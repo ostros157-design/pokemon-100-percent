@@ -8,11 +8,20 @@ class AppAppearance {
   static const _backgroundKey = 'appearance_background_dark';
   static const _textKey = 'appearance_text_color';
   static const _badgeKey = 'appearance_badge_color';
+  static const _textScaleKey = 'appearance_text_scale';
   static const _cardStyleKey = 'appearance_card_style';
 
   static final ValueNotifier<bool> darkBackground = ValueNotifier<bool>(false);
   static final ValueNotifier<Color> textColor = ValueNotifier<Color>(const Color(0xFF202124));
   static final ValueNotifier<Color> badgeColor = ValueNotifier<Color>(const Color(0xFF2E7D32));
+  static final ValueNotifier<double> textScale = ValueNotifier<double>(1.0);
+
+  static const textScaleOptions = <String, double>{
+    'Mały': 0.9,
+    'Domyślny': 1.0,
+    'Duży': 1.1,
+    'Bardzo duży': 1.2,
+  };
   /// 0 = zaokrąglony, 1 = kompaktowy, 2 = kanciasty.
   static final ValueNotifier<int> cardStyle = ValueNotifier<int>(0);
 
@@ -33,6 +42,8 @@ class AppAppearance {
     darkBackground.value = prefs.getBool(_backgroundKey) ?? false;
     textColor.value = Color(prefs.getInt(_textKey) ?? const Color(0xFF202124).value);
     badgeColor.value = Color(prefs.getInt(_badgeKey) ?? const Color(0xFF2E7D32).value);
+    final savedScale = prefs.getDouble(_textScaleKey) ?? 1.0;
+    textScale.value = textScaleOptions.values.contains(savedScale) ? savedScale : 1.0;
     cardStyle.value = (prefs.getInt(_cardStyleKey) ?? 0).clamp(0, 2);
   }
 
@@ -59,5 +70,12 @@ class AppAppearance {
     badgeColor.value = value;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setInt(_badgeKey, value.value);
+  }
+
+  static Future<void> setTextScale(double value) async {
+    if (!textScaleOptions.values.contains(value)) return;
+    textScale.value = value;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setDouble(_textScaleKey, value);
   }
 }
