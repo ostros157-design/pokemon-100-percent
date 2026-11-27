@@ -1614,19 +1614,48 @@ class _MapsScreenState extends State<MapsScreen> {
                                   .map((query) => _mapPokemonMatchDescription(location, query))
                                   .toSet()
                                   .toList();
-                              return ListTile(
-                                dense: true,
-                                contentPadding: EdgeInsets.zero,
-                                leading: const Icon(Icons.catching_pokemon),
-                                title: Text(name),
-                                subtitle: Text(matchDescriptions.join(' • ')),
-                                onTap: () {
-                                  _locationSearchController.text = name;
-                                  setState(() {
-                                    _pokemonSearchMode = false;
-                                    _searchQuery = name;
-                                  });
-                                },
+                              return Container(
+                                margin: const EdgeInsets.only(bottom: 6),
+                                decoration: BoxDecoration(
+                                  color: Theme.of(context).colorScheme.surfaceContainerLow,
+                                  borderRadius: BorderRadius.circular(12),
+                                  border: Border.all(
+                                    color: Theme.of(context).colorScheme.outlineVariant,
+                                  ),
+                                ),
+                                child: ListTile(
+                                  dense: true,
+                                  contentPadding: const EdgeInsets.symmetric(
+                                    horizontal: 12,
+                                    vertical: 2,
+                                  ),
+                                  leading: CircleAvatar(
+                                    backgroundColor: Theme.of(context).colorScheme.primaryContainer,
+                                    child: Icon(
+                                      Icons.catching_pokemon,
+                                      color: Theme.of(context).colorScheme.onPrimaryContainer,
+                                    ),
+                                  ),
+                                  title: Text(
+                                    name,
+                                    style: Theme.of(context).textTheme.titleSmall,
+                                  ),
+                                  subtitle: Padding(
+                                    padding: const EdgeInsets.only(top: 3),
+                                    child: Text(
+                                      matchDescriptions.join(' • '),
+                                      style: Theme.of(context).textTheme.bodySmall,
+                                    ),
+                                  ),
+                                  trailing: const Icon(Icons.chevron_right),
+                                  onTap: () {
+                                    _locationSearchController.text = name;
+                                    setState(() {
+                                      _pokemonSearchMode = false;
+                                      _searchQuery = name;
+                                    });
+                                  },
+                                ),
                               );
                             }),
                             if (normalizedQuery.isEmpty &&
@@ -1648,18 +1677,55 @@ class _MapsScreenState extends State<MapsScreen> {
                                 .map((location) {
                               final name = location['name'] as String? ?? 'Lokacja';
                               final kind = location['kind'] as String? ?? 'lokacja';
-                              final status = (location['dataStatus'] as String? ?? 'status nieznany')
-                                  .replaceAll('_', ' ');
-                              return ListTile(
-                                dense: true,
-                                contentPadding: EdgeInsets.zero,
-                                leading: const Icon(Icons.place_outlined),
-                                title: Text(name),
-                                subtitle: Text('$kind • $status'),
-                                onTap: () {
-                                  _locationSearchController.text = name;
-                                  setState(() => _searchQuery = name);
-                                },
+                              final rawStatus =
+                                  location['dataStatus'] as String? ?? 'status nieznany';
+                              final status = _mapDataStatusLabel(rawStatus);
+                              return Container(
+                                margin: const EdgeInsets.only(bottom: 6),
+                                decoration: BoxDecoration(
+                                  color: Theme.of(context).colorScheme.surfaceContainerLow,
+                                  borderRadius: BorderRadius.circular(12),
+                                  border: Border.all(
+                                    color: Theme.of(context).colorScheme.outlineVariant,
+                                  ),
+                                ),
+                                child: ListTile(
+                                  dense: true,
+                                  contentPadding: const EdgeInsets.symmetric(
+                                    horizontal: 12,
+                                    vertical: 2,
+                                  ),
+                                  leading: CircleAvatar(
+                                    backgroundColor: Theme.of(context).colorScheme.secondaryContainer,
+                                    child: Icon(
+                                      Icons.place_outlined,
+                                      color: Theme.of(context).colorScheme.onSecondaryContainer,
+                                    ),
+                                  ),
+                                  title: Text(
+                                    name,
+                                    style: Theme.of(context).textTheme.titleSmall,
+                                  ),
+                                  subtitle: Padding(
+                                    padding: const EdgeInsets.only(top: 3),
+                                    child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      children: [
+                                        Text(kind),
+                                        const SizedBox(height: 3),
+                                        Text(
+                                          status,
+                                          style: Theme.of(context).textTheme.bodySmall,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                  trailing: const Icon(Icons.chevron_right),
+                                  onTap: () {
+                                    _locationSearchController.text = name;
+                                    setState(() => _searchQuery = name);
+                                  },
+                                ),
                               );
                             }),
                             if (filteredMapLocations.isEmpty)
