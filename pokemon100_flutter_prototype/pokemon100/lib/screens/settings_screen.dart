@@ -57,6 +57,27 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 onChanged: AppAppearance.setTextColor,
               ),
               const Divider(height: 1, indent: 16, endIndent: 16),
+              ValueListenableBuilder<int>(
+                valueListenable: AppAppearance.cardStyle,
+                builder: (context, style, _) => ListTile(
+                  leading: const _SettingsIcon(icon: Icons.dashboard_customize_outlined),
+                  title: const Text('Kształt kart i przycisków'),
+                  subtitle: const Text('Zmień zaokrąglenia elementów interfejsu.'),
+                  trailing: DropdownButton<int>(
+                    value: style,
+                    underline: const SizedBox.shrink(),
+                    items: const [
+                      DropdownMenuItem(value: 0, child: Text('Zaokrąglony')),
+                      DropdownMenuItem(value: 1, child: Text('Kompaktowy')),
+                      DropdownMenuItem(value: 2, child: Text('Kanciasty')),
+                    ],
+                    onChanged: (value) {
+                      if (value != null) AppAppearance.setCardStyle(value);
+                    },
+                  ),
+                ),
+              ),
+              const Divider(height: 1, indent: 16, endIndent: 16),
               _ColorChoiceTile(
                 icon: Icons.color_lens_outlined,
                 title: 'Kolor znaczków',
