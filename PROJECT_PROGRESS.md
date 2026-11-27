@@ -1,3 +1,9 @@
+### Mapy — filtry lokacji (2026-11-27)
+
+- Dodano filtry listy lokacji według rodzaju miejsca (`kind`) oraz statusu danych (`dataStatus`), budowane dynamicznie z danych aktualnie wybranego regionu.
+- Filtry można łączyć z wyszukiwaniem tekstowym; dodano licznik wyników i przycisk czyszczenia filtrów. Nie zmieniono map, współrzędnych, pinezek, zdjęć ani źródłowych danych lokacji.
+- Zmiana zapisana na `fix/maps-screen-build-errors` (commit `a39c088`). Nie uruchomiono Flutter analyzer, testów ani APK; wymaga sprawdzenia na urządzeniu, zwłaszcza przy regionach z dużą liczbą statusów.
+
 ### Mapy — wyszukiwanie kilku Pokémonów jednocześnie (2026-11-27)
 
 - W trybie wyszukiwania Pokémonów można teraz dodawać kilka gatunków z podpowiedzi opartych na istniejącym Pokédexie.
