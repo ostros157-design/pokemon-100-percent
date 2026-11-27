@@ -85,6 +85,43 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 value: AppAppearance.badgeColor,
                 onChanged: AppAppearance.setBadgeColor,
               ),
+              const Divider(height: 1, indent: 16, endIndent: 16),
+              ValueListenableBuilder<double>(
+                valueListenable: AppAppearance.textScale,
+                builder: (context, selectedScale, _) => Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          const _SettingsIcon(icon: Icons.text_fields_rounded),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text('Wielkość tekstu', style: Theme.of(context).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
+                                const SizedBox(height: 2),
+                                Text('Dostosuj czytelność napisów w całej aplikacji.', style: Theme.of(context).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant)),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 12),
+                      SegmentedButton<double>(
+                        showSelectedIcon: false,
+                        segments: AppAppearance.textScaleOptions.entries.map((entry) => ButtonSegment<double>(value: entry.value, label: Text(entry.key))).toList(),
+                        selected: {selectedScale},
+                        onSelectionChanged: (selection) => AppAppearance.setTextScale(selection.first),
+                      ),
+                      const SizedBox(height: 8),
+                      Text('Przykład tekstu • Pokémon 100%', textScaler: TextScaler.linear(selectedScale), style: Theme.of(context).textTheme.bodyMedium),
+                    ],
+                  ),
+                ),
+              ),
             ],
           ),
           const SizedBox(height: 18),
