@@ -1,3 +1,10 @@
+### Wygląd aplikacji — wybór kształtu kart i kontrolek (2026-11-27)
+
+- Dodano zapisywaną lokalnie opcję stylu kształtów: zaokrąglony, kompaktowy i kanciasty.
+- Ustawienie wpływa na promienie narożników kart, przycisków, chipów, pól tekstowych i okien dialogowych w globalnym motywie; nie zmienia sprite’ów Pokémonów ani danych/funkcji modułów.
+- Wartość jest odczytywana z SharedPreferences i ograniczana do obsługiwanego zakresu 0–2.
+- Nie uruchomiono Flutter analyzer, testów ani APK; wymaga sprawdzenia przełączania stylów, zapisu po ponownym uruchomieniu oraz wyglądu na telefonie i PC.
+
 ### Pokédex i mapy — wyszukiwanie Pokémona na mapie (2026-11-12)
 
 - W szczegółach Pokémona dodano przycisk „Szukaj na mapie”, który otwiera ekran map z nazwą Pokémona i aktualnie wybraną grą.
