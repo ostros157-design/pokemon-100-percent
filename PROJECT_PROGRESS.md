@@ -1,3 +1,10 @@
+### Wygląd aplikacji — regulacja wielkości tekstu (2026-11-27)
+
+- Do ustawień wyglądu dodano cztery poziomy wielkości tekstu: mały (90%), domyślny (100%), duży (110%) i bardzo duży (120%).
+- Wybrana skala jest zapisywana lokalnie w ustawieniach urządzenia i stosowana globalnie przez MediaQuery, bez zmiany danych ani logiki ekranów.
+- Dodano podgląd tekstu w ustawieniach, aby łatwiej ocenić wybrany rozmiar.
+- Zmiana została zapisana na gałęzi fix/maps-screen-build-errors; nie uruchomiono Flutter analyzer, testów ani APK. Wymaga sprawdzenia na telefonie i PC, szczególnie układów z długimi etykietami.
+
 ### Wygląd aplikacji — wybór kształtu kart i kontrolek (2026-11-27)
 
 - Dodano zapisywaną lokalnie opcję stylu kształtów: zaokrąglony, kompaktowy i kanciasty.
