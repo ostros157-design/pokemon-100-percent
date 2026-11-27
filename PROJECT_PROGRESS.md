@@ -1,3 +1,10 @@
+### Mapy — wyszukiwanie kilku Pokémonów jednocześnie (2026-11-27)
+
+- W trybie wyszukiwania Pokémonów można teraz dodawać kilka gatunków z podpowiedzi opartych na istniejącym Pokédexie.
+- Wybrane Pokémony są pokazane jako usuwalne etykiety; wyniki obejmują lokacje, w których dane offline wskazują przynajmniej jednego z wybranych Pokémonów.
+- Opis wyniku pokazuje dopasowania dla wybranych gatunków. Nie dodano ani nie zmieniono współrzędnych, pinezek, map, zdjęć ani danych spotkań.
+- Zmiana zapisana na `fix/maps-screen-build-errors` (commit `c01a292`). Nie uruchomiono Flutter analyzer, testów ani APK; wymaga sprawdzenia wyboru wielu Pokémonów i przejść do lokacji na urządzeniu.
+
 ### Wygląd aplikacji — regulacja wielkości tekstu (2026-11-27)
 
 - Do ustawień wyglądu dodano cztery poziomy wielkości tekstu: mały (90%), domyślny (100%), duży (110%) i bardzo duży (120%).
