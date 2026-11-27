@@ -43,6 +43,8 @@ class _MapsScreenState extends State<MapsScreen> {
   bool _mapIndexesLoading = true;
   bool _pokemonSearchMode = false;
   final Set<String> _selectedMapPokemonNames = <String>{};
+  String? _selectedLocationKind;
+  String? _selectedLocationDataStatus;
 
   @override
   void dispose() {
@@ -843,6 +845,26 @@ class _MapsScreenState extends State<MapsScreen> {
         break;
       }
     }
+    final locationKinds = _activeMapIndexLocations
+        .map((location) => location['kind'] as String? ?? 'lokacja')
+        .toSet()
+        .toList()
+      ..sort();
+    final locationStatuses = _activeMapIndexLocations
+        .map((location) =>
+            location['dataStatus'] as String? ?? 'status nieznany')
+        .toSet()
+        .toList()
+      ..sort();
+    final filteredMapLocations = _activeMapIndexLocations.where((location) {
+      final kind = location['kind'] as String? ?? 'lokacja';
+      final status =
+          location['dataStatus'] as String? ?? 'status nieznany';
+      return _matchesMapLocation(location, normalizedQuery) &&
+          (_selectedLocationKind == null || kind == _selectedLocationKind) &&
+          (_selectedLocationDataStatus == null ||
+              status == _selectedLocationDataStatus);
+    }).toList(growable: false);
     final locationEntries = allLocationEntries
         .where((entry) => entry.key.toLowerCase().contains(normalizedQuery))
         .toList();
@@ -1432,7 +1454,80 @@ class _MapsScreenState extends State<MapsScreen> {
                   controller: _locationSearchController,
                   onChanged: (value) => setState(() => _searchQuery = value),
                 ),
-                if (_pokemonSearchMode && _selectedMapPokemonNames.isNotEmpty) ...[
+                if (!_pokemonSearchMode && _activeMapIndex != null) ...[
+                  const SizedBox(height: 10),
+                  Text(
+                    'Filtry lokacji',
+                    style: Theme.of(context).textTheme.titleSmall,
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Rodzaj miejsca',
+                    style: Theme.of(context).textTheme.labelMedium,
+                  ),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 4,
+                    children: [
+                      FilterChip(
+                        label: const Text('Wszystkie'),
+                        selected: _selectedLocationKind == null,
+                        onSelected: (_) =>
+                            setState(() => _selectedLocationKind = null),
+                      ),
+                      ...locationKinds.map((kind) => FilterChip(
+                            label: Text(kind),
+                            selected: _selectedLocationKind == kind,
+                            onSelected: (_) => setState(() {
+                              _selectedLocationKind =
+                                  _selectedLocationKind == kind ? null : kind;
+                            }),
+                          )),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Status danych',
+                    style: Theme.of(context).textTheme.labelMedium,
+                  ),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 4,
+                    children: [
+                      FilterChip(
+                        label: const Text('Wszystkie'),
+                        selected: _selectedLocationDataStatus == null,
+                        onSelected: (_) => setState(
+                            () => _selectedLocationDataStatus = null),
+                      ),
+                      ...locationStatuses.map((status) => FilterChip(
+                            label: Text(_mapDataStatusLabel(status)),
+                            selected: _selectedLocationDataStatus == status,
+                            onSelected: (_) => setState(() {
+                              _selectedLocationDataStatus =
+                                  _selectedLocationDataStatus == status
+                                      ? null
+                                      : status;
+                            }),
+                          )),
+                    ],
+                  ),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: TextButton.icon(
+                      onPressed: _selectedLocationKind == null &&
+                              _selectedLocationDataStatus == null
+                          ? null
+                          : () => setState(() {
+                                _selectedLocationKind = null;
+                                _selectedLocationDataStatus = null;
+                              }),
+                      icon: const Icon(Icons.filter_alt_off),
+                      label: const Text('Wyczyść filtry'),
+                    ),
+                  ),
+                ],
+                if (_pokemonSearchMode && _selectedMapPokemonNames.isNotEmpty) [
                   const SizedBox(height: 8),
                   Text(
                     'Wybrane Pokémony (${_selectedMapPokemonNames.length})',
@@ -1544,8 +1639,11 @@ class _MapsScreenState extends State<MapsScreen> {
                                 'Nie znaleziono go w dostępnych danych spotkań tej gry i regionu.',
                               ),
                           ] else ...[
-                            ..._activeMapIndexLocations
-                                .where((location) => _matchesMapLocation(location, normalizedQuery))
+                            Text(
+                              'Wyniki: ${filteredMapLocations.length}',
+                              style: Theme.of(context).textTheme.labelMedium,
+                            ),
+                            ...filteredMapLocations
                                 .take(normalizedQuery.isEmpty ? 8 : 15)
                                 .map((location) {
                               final name = location['name'] as String? ?? 'Lokacja';
@@ -1564,10 +1662,8 @@ class _MapsScreenState extends State<MapsScreen> {
                                 },
                               );
                             }),
-                            if (_activeMapIndexLocations
-                                .where((location) => _matchesMapLocation(location, normalizedQuery))
-                                .isEmpty)
-                              const Text('Brak lokacji o tej nazwie w indeksie regionu.'),
+                            if (filteredMapLocations.isEmpty)
+                              const Text('Brak lokacji pasujących do wyszukiwania i wybranych filtrów.'),
                           ],
                         ],
                       ),
