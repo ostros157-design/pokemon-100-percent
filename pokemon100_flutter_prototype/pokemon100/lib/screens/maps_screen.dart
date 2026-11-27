@@ -42,6 +42,7 @@ class _MapsScreenState extends State<MapsScreen> {
   final Map<String, Map<String, dynamic>> _mapIndexes = <String, Map<String, dynamic>>{};
   bool _mapIndexesLoading = true;
   bool _pokemonSearchMode = false;
+  final Set<String> _selectedMapPokemonNames = <String>{};
 
   @override
   void dispose() {
@@ -820,8 +821,15 @@ class _MapsScreenState extends State<MapsScreen> {
     // route progression better than alphabetical sorting.
     final allLocationEntries = _locations.entries.toList();
     final normalizedQuery = _searchQuery.trim().toLowerCase();
+    final selectedPokemonQueries = _selectedMapPokemonNames
+        .map(_normalizePokemonName)
+        .toList(growable: false);
     final pokemonLocationEntries = _activeMapIndexLocations
-        .where((location) => _matchesMapPokemon(location, normalizedQuery))
+        .where((location) => selectedPokemonQueries.isEmpty
+            ? _matchesMapPokemon(location, normalizedQuery)
+            : selectedPokemonQueries.any(
+                (query) => _matchesMapPokemon(location, query),
+              ))
         .toList(growable: false);
     // Every named node on the full Kanto schematic can be selected, not
     // only the first few tutorial locations.
@@ -1394,6 +1402,7 @@ class _MapsScreenState extends State<MapsScreen> {
                     setState(() {
                       _pokemonSearchMode = selection.first;
                       _searchQuery = '';
+                      _selectedMapPokemonNames.clear();
                       _locationSearchController.clear();
                     });
                   },
@@ -1423,6 +1432,56 @@ class _MapsScreenState extends State<MapsScreen> {
                   controller: _locationSearchController,
                   onChanged: (value) => setState(() => _searchQuery = value),
                 ),
+                if (_pokemonSearchMode && _selectedMapPokemonNames.isNotEmpty) ...[
+                  const SizedBox(height: 8),
+                  Text(
+                    'Wybrane Pokémony (${_selectedMapPokemonNames.length})',
+                    style: Theme.of(context).textTheme.labelLarge,
+                  ),
+                  const SizedBox(height: 4),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 6,
+                    children: _selectedMapPokemonNames.map((name) {
+                      return InputChip(
+                        avatar: const Icon(Icons.catching_pokemon, size: 16),
+                        label: Text(name),
+                        onDeleted: () => setState(
+                          () => _selectedMapPokemonNames.remove(name),
+                        ),
+                      );
+                    }).toList(),
+                  ),
+                ],
+                if (_pokemonSearchMode && normalizedQuery.isNotEmpty) ...[
+                  const SizedBox(height: 6),
+                  Text(
+                    'Dodaj Pokémony do wspólnego wyszukiwania',
+                    style: Theme.of(context).textTheme.labelMedium,
+                  ),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 4,
+                    children: pokemonList
+                        .where((pokemon) =>
+                            _normalizePokemonName(pokemon.name)
+                                .contains(_normalizePokemonName(_searchQuery)) &&
+                            !_selectedMapPokemonNames.contains(pokemon.name))
+                        .take(10)
+                        .map((pokemon) => ActionChip(
+                              avatar: const Icon(Icons.add, size: 16),
+                              label: Text(pokemon.name),
+                              onPressed: () {
+                                setState(() {
+                                  _selectedMapPokemonNames.add(pokemon.name);
+                                  _searchQuery = '';
+                                  _locationSearchController.clear();
+                                });
+                              },
+                            ))
+                        .toList(),
+                  ),
+                ],
                 if (_mapIndexesLoading)
                   const Padding(
                     padding: EdgeInsets.symmetric(vertical: 12),
@@ -1452,14 +1511,20 @@ class _MapsScreenState extends State<MapsScreen> {
                             const SizedBox(height: 8),
                             ...pokemonLocationEntries.take(20).map((location) {
                               final name = location['name'] as String? ?? 'Lokacja';
+                              final matchQueries = selectedPokemonQueries.isEmpty
+                                  ? <String>[normalizedQuery]
+                                  : selectedPokemonQueries;
+                              final matchDescriptions = matchQueries
+                                  .where((query) => _matchesMapPokemon(location, query))
+                                  .map((query) => _mapPokemonMatchDescription(location, query))
+                                  .toSet()
+                                  .toList();
                               return ListTile(
                                 dense: true,
                                 contentPadding: EdgeInsets.zero,
                                 leading: const Icon(Icons.catching_pokemon),
                                 title: Text(name),
-                                subtitle: Text(
-                                  _mapPokemonMatchDescription(location, normalizedQuery),
-                                ),
+                                subtitle: Text(matchDescriptions.join(' • ')),
                                 onTap: () {
                                   _locationSearchController.text = name;
                                   setState(() {
@@ -1469,9 +1534,11 @@ class _MapsScreenState extends State<MapsScreen> {
                                 },
                               );
                             }),
-                            if (normalizedQuery.isEmpty)
-                              const Text('Wpisz nazwę Pokémona, aby znaleźć lokacje.'),
-                            if (normalizedQuery.isNotEmpty &&
+                            if (normalizedQuery.isEmpty &&
+                                _selectedMapPokemonNames.isEmpty)
+                              const Text('Wpisz nazwę Pokémona i wybierz go z podpowiedzi; możesz dodać kilka Pokémonów.'),
+                            if ((normalizedQuery.isNotEmpty ||
+                                    _selectedMapPokemonNames.isNotEmpty) &&
                                 pokemonLocationEntries.isEmpty)
                               const Text(
                                 'Nie znaleziono go w dostępnych danych spotkań tej gry i regionu.',
