@@ -8,10 +8,13 @@ class AppAppearance {
   static const _backgroundKey = 'appearance_background_dark';
   static const _textKey = 'appearance_text_color';
   static const _badgeKey = 'appearance_badge_color';
+  static const _cardStyleKey = 'appearance_card_style';
 
   static final ValueNotifier<bool> darkBackground = ValueNotifier<bool>(false);
   static final ValueNotifier<Color> textColor = ValueNotifier<Color>(const Color(0xFF202124));
   static final ValueNotifier<Color> badgeColor = ValueNotifier<Color>(const Color(0xFF2E7D32));
+  /// 0 = zaokrąglony, 1 = kompaktowy, 2 = kanciasty.
+  static final ValueNotifier<int> cardStyle = ValueNotifier<int>(0);
 
   static const colorOptions = <String, Color>{
     'Czarny': Color(0xFF202124),
@@ -30,6 +33,7 @@ class AppAppearance {
     darkBackground.value = prefs.getBool(_backgroundKey) ?? false;
     textColor.value = Color(prefs.getInt(_textKey) ?? const Color(0xFF202124).value);
     badgeColor.value = Color(prefs.getInt(_badgeKey) ?? const Color(0xFF2E7D32).value);
+    cardStyle.value = (prefs.getInt(_cardStyleKey) ?? 0).clamp(0, 2);
   }
 
   static Future<void> setDarkBackground(bool value) async {
@@ -42,6 +46,13 @@ class AppAppearance {
     textColor.value = value;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setInt(_textKey, value.value);
+  }
+
+  static Future<void> setCardStyle(int value) async {
+    final safeValue = value.clamp(0, 2);
+    cardStyle.value = safeValue;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setInt(_cardStyleKey, safeValue);
   }
 
   static Future<void> setBadgeColor(Color value) async {
