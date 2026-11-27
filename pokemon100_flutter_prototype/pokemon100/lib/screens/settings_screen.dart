@@ -110,11 +110,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         ],
                       ),
                       const SizedBox(height: 12),
-                      SegmentedButton<double>(
-                        showSelectedIcon: false,
-                        segments: AppAppearance.textScaleOptions.entries.map((entry) => ButtonSegment<double>(value: entry.value, label: Text(entry.key))).toList(),
-                        selected: {selectedScale},
-                        onSelectionChanged: (selection) => AppAppearance.setTextScale(selection.first),
+                      Wrap(
+                        spacing: 8,
+                        runSpacing: 8,
+                        children: AppAppearance.textScaleOptions.entries.map((entry) {
+                          final isSelected = selectedScale == entry.value;
+                          return ChoiceChip(
+                            label: Text(entry.key),
+                            selected: isSelected,
+                            onSelected: (_) => AppAppearance.setTextScale(entry.value),
+                          );
+                        }).toList(),
                       ),
                       const SizedBox(height: 8),
                       Text('Przykład tekstu • Pokémon 100%', textScaler: TextScaler.linear(selectedScale), style: Theme.of(context).textTheme.bodyMedium),
