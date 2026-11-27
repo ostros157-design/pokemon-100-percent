@@ -147,6 +147,16 @@ class _PokemonGuideAppState extends State<PokemonGuideApp> {
                     ),
                   ),
                   home: const HomeScreen(),
+                  builder: (context, child) => ValueListenableBuilder<double>(
+                    valueListenable: AppAppearance.textScale,
+                    builder: (context, scale, _) {
+                      final mediaQuery = MediaQuery.of(context);
+                      return MediaQuery(
+                        data: mediaQuery.copyWith(textScaler: TextScaler.linear(scale)),
+                        child: child ?? const SizedBox.shrink(),
+                      );
+                    },
+                  ),
                 );
               },
             );
