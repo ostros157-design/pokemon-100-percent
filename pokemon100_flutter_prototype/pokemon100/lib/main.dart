@@ -42,6 +42,11 @@ class _PokemonGuideAppState extends State<PokemonGuideApp> {
             return ValueListenableBuilder<Color>(
               valueListenable: AppAppearance.badgeColor,
               builder: (context, badgeColor, _) {
+                return ValueListenableBuilder<int>(
+                  valueListenable: AppAppearance.cardStyle,
+                  builder: (context, cardStyle, _) {
+                final cardRadius = cardStyle == 0 ? 14.0 : (cardStyle == 1 ? 8.0 : 2.0);
+                final controlRadius = cardStyle == 0 ? 12.0 : (cardStyle == 1 ? 8.0 : 4.0);
                 final background = isDark ? const Color(0xFF121212) : Colors.white;
                 final foreground = isDark && textColor == const Color(0xFF202124)
                     ? Colors.white
@@ -76,27 +81,27 @@ class _PokemonGuideAppState extends State<PokemonGuideApp> {
                       backgroundColor: badgeColor.withOpacity(0.14),
                       labelStyle: TextStyle(color: foreground),
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10),
+                        borderRadius: BorderRadius.circular(controlRadius),
                         side: BorderSide(color: badgeColor.withOpacity(0.22)),
                       ),
                     ),
                     listTileTheme: ListTileThemeData(
                       textColor: foreground,
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(12),
+                        borderRadius: BorderRadius.circular(controlRadius),
                       ),
                     ),
                     cardTheme: CardThemeData(
                       color: isDark ? const Color(0xFF1E1E1E) : const Color(0xFFF8F8F8),
                       elevation: 0.5,
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(14),
+                        borderRadius: BorderRadius.circular(cardRadius),
                         side: BorderSide(color: badgeColor.withOpacity(0.18)),
                       ),
                     ),
                     dialogTheme: DialogThemeData(
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(16),
+                        borderRadius: BorderRadius.circular(cardRadius + 2),
                       ),
                     ),
                     bottomSheetTheme: const BottomSheetThemeData(
