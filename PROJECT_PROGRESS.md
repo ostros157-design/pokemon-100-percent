@@ -1,3 +1,9 @@
+### Mapy — czytelniejsze wyniki wyszukiwania (2026-11-27)
+
+- Wyniki lokacji i Pokémonów mają teraz osobne, delikatnie obramowane karty z ikoną w kolorowym polu, wyraźniejszą nazwą i strzałką wskazującą możliwość otwarcia szczegółów.
+- W wynikach lokacji status danych jest prezentowany przez istniejące polskie etykiety zamiast surowych identyfikatorów technicznych; rozdzielono wizualnie rodzaj lokacji i status.
+- Nie zmieniono grafik map, współrzędnych, pinezek ani danych źródłowych. Zmiana zapisana na `fix/maps-screen-build-errors` (commit `5783fb4`). Nie uruchomiono Flutter analyzer, testów ani APK; wygląd kart wymaga sprawdzenia w aplikacji na telefonie i PC.
+
 ### Mapy — filtry lokacji (2026-11-27)
 
 - Dodano filtry listy lokacji według rodzaju miejsca (`kind`) oraz statusu danych (`dataStatus`), budowane dynamicznie z danych aktualnie wybranego regionu.
