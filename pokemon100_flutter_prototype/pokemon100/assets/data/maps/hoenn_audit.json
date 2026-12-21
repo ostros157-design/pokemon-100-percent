@@ -90,6 +90,26 @@
       "id": "bulbapedia-route-103",
       "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_103",
       "scope": "Route 103 connection to Route 110, Oldale Town and Altering Cave"
+    },
+    {
+      "id": "bulbapedia-route-112",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_112",
+      "scope": "Route 112, Mt. Chimney, Cable Car, Fiery Path and Jagged Pass"
+    },
+    {
+      "id": "bulbapedia-route-122",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_122",
+      "scope": "Route 122 and the Ruby/Sapphire/Emerald versus ORAS Route 123 passage"
+    },
+    {
+      "id": "bulbapedia-route-128",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_128",
+      "scope": "Route 128 connections and Seafloor Cavern access"
+    },
+    {
+      "id": "bulbapedia-route-134",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_134",
+      "scope": "Route 134 connections, westbound current and Sealed Chamber access"
     }
   ],
   "locations": [
@@ -369,7 +389,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -385,7 +405,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -402,7 +422,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -420,7 +440,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -438,7 +458,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -455,7 +475,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -471,7 +491,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -489,7 +509,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -505,7 +525,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -523,7 +543,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -543,7 +563,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -557,15 +577,18 @@
         "route_111",
         "lavaridge_town",
         "fiery_path",
-        "jagged_pass"
+        "jagged_pass",
+        "mt_chimney"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
-        "bulbapedia-route-list"
-      ]
+        "bulbapedia-route-list",
+        "bulbapedia-route-112"
+      ],
+      "notes": "Route 112 has two sections around Mt. Chimney. The Cable Car Base Station on the route provides access to the summit; Fiery Path connects the two route sections, while Jagged Pass descends from the mountain."
     },
     {
       "id": "route_113",
@@ -577,7 +600,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -595,7 +618,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -612,7 +635,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -629,7 +652,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -645,7 +668,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -663,7 +686,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -680,7 +703,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -698,7 +721,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -716,7 +739,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -733,11 +756,13 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
-        "bulbapedia-route-list"
-      ]
+        "bulbapedia-route-list",
+        "bulbapedia-route-122"
+      ],
+      "notes": "Mt. Pyre stands on the island in the middle of this water route. In Omega Ruby and Alpha Sapphire, rocks block the passage from Route 122 to Route 123; the old through-route connection from Ruby, Sapphire and Emerald is therefore not traversable in the remakes."
     },
     {
       "id": "route_123",
@@ -749,11 +774,12 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
-      ]
+      ],
+      "notes": "In Ruby, Sapphire and Emerald, Route 123 connects to Route 122 and Route 118. In Omega Ruby and Alpha Sapphire, the Route 122 exit is blocked by rocks, so use the Route 118 side."
     },
     {
       "id": "route_124",
@@ -766,7 +792,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -783,7 +809,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -801,7 +827,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -819,7 +845,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -837,10 +863,11 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
-        "bulbapedia-route-list"
+        "bulbapedia-route-list",
+        "bulbapedia-route-128"
       ]
     },
     {
@@ -855,7 +882,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -873,7 +900,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -890,7 +917,7 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
@@ -906,11 +933,12 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
-      ]
+      ],
+      "notes": "Routes 132, 133 and 134 contain strong currents and shallow-water stopping points. Their route graph represents neighboring areas, not unrestricted two-way Surf movement."
     },
     {
       "id": "route_133",
@@ -922,11 +950,12 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
-      ]
+      ],
+      "notes": "Routes 132, 133 and 134 contain strong currents and shallow-water stopping points. Their route graph represents neighboring areas, not unrestricted two-way Surf movement."
     },
     {
       "id": "route_134",
@@ -939,11 +968,13 @@
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
-      "dataStatus": "route_known_topology_pending_game_variant_audit",
+      "dataStatus": "route_connections_audited_variant_traversal_notes_added",
       "sourceIds": [
         "bulbapedia-hoenn-region",
-        "bulbapedia-route-list"
-      ]
+        "bulbapedia-route-list",
+        "bulbapedia-route-134"
+      ],
+      "notes": "The strong current on Route 134 makes the main Surf passage westbound from Route 133 toward Slateport City. The Sealed Chamber entrance is underwater near the eastern end."
     },
     {
       "id": "petalburg_woods",

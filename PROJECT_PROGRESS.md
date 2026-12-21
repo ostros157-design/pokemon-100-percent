@@ -1,3 +1,11 @@
+## Audyt Hoenn — wszystkie trasy 101–134 (2026-12-21)
+- Przejrzano wszystkie 34 trasy lądowe i wodne, ich sąsiedztwo z miastami, trasami i lokacjami specjalnymi. Zachowano podział na 18 tras lądowych i 16 wodnych; nie dodawano pinezek ani współrzędnych.
+- Poprawiono brakujące połączenie Route 112 z Mt. Chimney, ponieważ na Route 112 znajduje się stacja kolejki linowej prowadzącej na szczyt. Fiery Path łączy dwie części Route 112, a Jagged Pass prowadzi w dół od góry.
+- Dodano notatki o ważnych ograniczeniach przejścia: Route 122 → Route 123 jest zablokowane w Omega Ruby / Alpha Sapphire; Route 134 ma prąd morski wymuszający główny kierunek przeprawy na zachód; Route 132–134 nie są swobodnymi, dwukierunkowymi odcinkami Surf.
+- Potwierdzono m.in. Route 103 z Route 110 i Oldale Town, Route 105 z Island Cave, Route 118 z Route 119 i Route 123, Route 128 z Ever Grande City i Seafloor Cavern oraz Route 130 z Mirage Island (Gen III) / Secret Meadow (ORAS). Dostępność obiektów zależnych od wersji nadal jest filtrowana przez `availableIn`.
+- Źródła: Bulbapedia — Hoenn, lista tras oraz osobne strony Route 102, 103, 104, 105, 110, 111, 112, 113, 114, 115, 116, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133 i 134; Serebii Pokéarth dla dodatkowej kontroli wyjść i przejść.
+- Kontrola spójności wykonana przed zapisem: 34 trasy, brak brakujących identyfikatorów w `connectsTo`, brak powtórzonych ID. Współrzędne pozostają `unverified`. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Audyt Hoenn — brakujące lokacje i korekta połączeń (2026-12-21)
 - Dodano 11 potwierdzonych lokacji: Island Cave, Ancient Tomb, Sealed Chamber, Southern Island, Mirage Island, Battle Tower (Ruby/Sapphire), Mossdeep Space Center, Sea Mauville, Secret Islet, Secret Meadow i Secret Shore.
 - Rozdzielono dostępność wersji: Battle Tower tylko Ruby/Sapphire; Mirage Island tylko Ruby/Sapphire/Emerald; Sea Mauville i trzy Secret Spots tylko Omega Ruby/Alpha Sapphire. Abandoned Ship ograniczono do Ruby/Sapphire/Emerald, ponieważ w ORAS zastępuje je Sea Mauville.
