@@ -85,6 +85,11 @@
       "id": "bulbapedia-secret-shore",
       "url": "https://bulbapedia.bulbagarden.net/wiki/Secret_Shore",
       "scope": "Secret Shore and Route 129 underwater access"
+    },
+    {
+      "id": "bulbapedia-route-103",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_103",
+      "scope": "Route 103 connection to Route 110, Oldale Town and Altering Cave"
     }
   ],
   "locations": [
@@ -392,7 +397,8 @@
       "kind": "route",
       "connectsTo": [
         "oldale_town",
-        "altering_cave"
+        "altering_cave",
+        "route_110"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -512,7 +518,8 @@
       "connectsTo": [
         "mauville_city",
         "slateport_city",
-        "new_mauville"
+        "new_mauville",
+        "route_103"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",

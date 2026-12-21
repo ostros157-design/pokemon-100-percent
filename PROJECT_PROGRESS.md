@@ -2,7 +2,7 @@
 - Dodano 11 potwierdzonych lokacji: Island Cave, Ancient Tomb, Sealed Chamber, Southern Island, Mirage Island, Battle Tower (Ruby/Sapphire), Mossdeep Space Center, Sea Mauville, Secret Islet, Secret Meadow i Secret Shore.
 - Rozdzielono dostępność wersji: Battle Tower tylko Ruby/Sapphire; Mirage Island tylko Ruby/Sapphire/Emerald; Sea Mauville i trzy Secret Spots tylko Omega Ruby/Alpha Sapphire. Abandoned Ship ograniczono do Ruby/Sapphire/Emerald, ponieważ w ORAS zastępuje je Sea Mauville.
 - Dodano połączenia do właściwych tras i miast: Route 105, 108, 120, 126, 129, 130 i 134; Southern Island ma wpisane dwa potwierdzone sposoby dostępu (ferry z Lilycove w Gen III oraz fabularny dostęp z Route 118 w ORAS).
-- Usunięto błędne bezpośrednie połączenie Route 103 z Route 110. Wszystkie nowe i istniejące współrzędne pozostają unverified; nie dodano pinezek ani pozycji na mapie.
+- Zweryfikowano połączenie Route 103 z Route 110 i zachowano je; trasa jest rozdzielona rzeką, ale oba odcinki łączy przejście dostępne po uzyskaniu Surf. Wszystkie nowe i istniejące współrzędne pozostają unverified; nie dodano pinezek ani pozycji na mapie.
 - Źródła: Bulbapedia — Hoenn, Island Cave, Ancient Tomb, Sealed Chamber, Southern Island, Mirage Island, Battle Tower, Mossdeep Space Center, Sea Mauville, Secret Islet, Secret Meadow i Secret Shore. Faraway Island pominięto, ponieważ źródła klasyfikują ją jako lokację poza Hoenn, mimo że występuje w Emerald.
 - Kontrola struktury JSON i połączeń wykonana przed zapisem. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
 
