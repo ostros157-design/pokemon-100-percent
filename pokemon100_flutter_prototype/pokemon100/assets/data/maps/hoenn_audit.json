@@ -762,7 +762,15 @@
         "bulbapedia-route-list",
         "bulbapedia-route-122"
       ],
-      "notes": "Mt. Pyre stands on the island in the middle of this water route. In Omega Ruby and Alpha Sapphire, rocks block the passage from Route 122 to Route 123; the old through-route connection from Ruby, Sapphire and Emerald is therefore not traversable in the remakes."
+      "notes": "Mt. Pyre stands on the island in the middle of this water route. In Omega Ruby and Alpha Sapphire, rocks block the passage from Route 122 to Route 123; the old through-route connection from Ruby, Sapphire and Emerald is therefore not traversable in the remakes.",
+      "blockedConnectionsByGame": {
+        "omega_ruby": [
+          "route_123"
+        ],
+        "alpha_sapphire": [
+          "route_123"
+        ]
+      }
     },
     {
       "id": "route_123",
@@ -779,7 +787,15 @@
         "bulbapedia-hoenn-region",
         "bulbapedia-route-list"
       ],
-      "notes": "In Ruby, Sapphire and Emerald, Route 123 connects to Route 122 and Route 118. In Omega Ruby and Alpha Sapphire, the Route 122 exit is blocked by rocks, so use the Route 118 side."
+      "notes": "In Ruby, Sapphire and Emerald, Route 123 connects to Route 122 and Route 118. In Omega Ruby and Alpha Sapphire, the Route 122 exit is blocked by rocks, so use the Route 118 side.",
+      "blockedConnectionsByGame": {
+        "omega_ruby": [
+          "route_122"
+        ],
+        "alpha_sapphire": [
+          "route_122"
+        ]
+      }
     },
     {
       "id": "route_124",
@@ -1076,7 +1092,8 @@
       "kind": "mountain",
       "connectsTo": [
         "jagged_pass",
-        "team_magma_hideout"
+        "team_magma_hideout",
+        "route_112"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",

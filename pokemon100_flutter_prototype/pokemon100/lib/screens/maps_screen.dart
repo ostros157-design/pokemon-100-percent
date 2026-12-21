@@ -1577,8 +1577,14 @@ class _MapsScreenState extends State<MapsScreen> {
                       final itemsSummary = _mapItemsSummary(location['items']);
                       final trainersSummary = _mapTrainersSummary(location['trainers']);
                       final eventsSummary = _mapEventsSummary(location['events']);
+                      final blockedConnectionsByGame =
+                          location['blockedConnectionsByGame'] as Map?;
+                      final blockedForSelectedGame =
+                          blockedConnectionsByGame?[_selectedGameId] as List?;
                       final connectedLocations = (location['connectsTo'] as List?)
                               ?.whereType<String>()
+                              .where((id) =>
+                                  !(blockedForSelectedGame?.contains(id) ?? false))
                               .map((id) => _activeMapIndexLocations.firstWhere(
                                     (candidate) => candidate['id'] == id,
                                     orElse: () => <String, dynamic>{'id': id, 'name': id},

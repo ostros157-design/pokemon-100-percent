@@ -1,3 +1,9 @@
+## Audyt Hoenn — połączenia zależne od wersji w ekranie mapy (2026-12-21)
+- Uzupełniono dwustronne połączenie Route 112 ↔ Mt. Chimney, w tym dostęp do szczytu kolejką linową.
+- Dodano jawne wyjątki dla przejścia Route 122 ↔ Route 123: połączenie jest zablokowane w Omega Ruby i Alpha Sapphire, ale pozostaje dostępne w Ruby, Sapphire i Emerald.
+- Ekran mapy odczytuje teraz `blockedConnectionsByGame` i ukrywa niedostępne przejście na karcie połączeń dla wybranej gry. Pozostałe połączenia nie są zmieniane.
+- Kontrola struktury i warunków filtrowania wykonana przed zapisem. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Audyt Hoenn — wszystkie trasy 101–134 (2026-12-21)
 - Przejrzano wszystkie 34 trasy lądowe i wodne, ich sąsiedztwo z miastami, trasami i lokacjami specjalnymi. Zachowano podział na 18 tras lądowych i 16 wodnych; nie dodawano pinezek ani współrzędnych.
 - Poprawiono brakujące połączenie Route 112 z Mt. Chimney, ponieważ na Route 112 znajduje się stacja kolejki linowej prowadzącej na szczyt. Fiery Path łączy dwie części Route 112, a Jagged Pass prowadzi w dół od góry.
