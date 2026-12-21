@@ -1,3 +1,10 @@
+## Mapy Hoenn — lokacje charakterystyczne dla Emerald (2026-12-21)
+- Dodano siedem lokacji: Mirage Tower, Desert Underpass, Trainer Hill, Artisan Cave, Altering Cave, Marine Cave i Terra Cave. Wszystkie są oznaczone jako dostępne w Emerald, a wpisy zachowują status współrzędnych `unverified`.
+- Dodano połączenia z odpowiednimi trasami i Battle Frontier. Marine Cave i Terra Cave mają wiele możliwych tras położenia i są opisane jako dynamiczne lokacje pogodowe; nie przypisano im jednego punktu na mapie.
+- Poprawiono dostępność kryjówek: Team Magma Hideout dla Ruby/Emerald/Omega Ruby, Team Aqua Hideout dla Sapphire/Emerald/Alpha Sapphire. Nie zmieniano danych spotkań, trenerów ani przedmiotów.
+- Źródła: [Bulbapedia — Hoenn](https://bulbapedia.bulbagarden.net/wiki/Hoenn), [Pokémon Emerald](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald), [Mirage Tower](https://bulbapedia.bulbagarden.net/wiki/Mirage_Tower), [Desert Underpass](https://bulbapedia.bulbagarden.net/wiki/Desert_Underpass), [Terra Cave](https://bulbapedia.bulbagarden.net/wiki/Terra_Cave), [Altering Cave](https://bulbapedia.bulbagarden.net/wiki/Altering_Cave), [Artisan Cave](https://bulbapedia.bulbagarden.net/wiki/Artisan_Cave).
+- Kontrola struktury JSON wykonana przed zapisem. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Mapy Hoenn — rozdzielenie obiektów zależnych od wersji gry (2026-12-21)
 - Uogólniono filtrowanie lokacji z polem `availableIn`, aby działało dla wszystkich regionów, a nie tylko dla Johto. W Hoenn Battle Frontier jest dostępny wyłącznie w Emerald, a Battle Resort wyłącznie w Omega Ruby / Alpha Sapphire.
 - Nie dodano współrzędnych ani pinezek; status pozycji obu obiektów pozostaje niezweryfikowany. Źródła: [Bulbapedia — Hoenn](https://bulbapedia.bulbagarden.net/wiki/Hoenn) i [Bulbapedia — Battle Frontier](https://bulbapedia.bulbagarden.net/wiki/Hoenn_Battle_Frontier).

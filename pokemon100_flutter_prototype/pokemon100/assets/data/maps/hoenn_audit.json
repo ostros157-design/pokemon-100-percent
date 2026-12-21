@@ -25,6 +25,11 @@
       "id": "pokemony-hoenn",
       "url": "https://www.pokemony.com/en/locations?region=hoenn",
       "scope": "Hoenn location inventory and schematic-map conventions"
+    },
+    {
+      "id": "bulbapedia-emerald-version",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald",
+      "scope": "Emerald-exclusive areas, post-game access and version differences"
     }
   ],
   "locations": [
@@ -332,7 +337,8 @@
       "kind": "route",
       "connectsTo": [
         "oldale_town",
-        "route_110"
+        "route_110",
+        "altering_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -366,7 +372,8 @@
       "kind": "water_route",
       "connectsTo": [
         "route_104",
-        "route_106"
+        "route_106",
+        "marine_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -468,7 +475,9 @@
         "route_113",
         "route_112",
         "mauville_city",
-        "desert_ruins"
+        "desert_ruins",
+        "mirage_tower",
+        "trainer_hill"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -518,7 +527,9 @@
       "kind": "route",
       "connectsTo": [
         "fallarbor_town",
-        "meteor_falls"
+        "meteor_falls",
+        "desert_underpass",
+        "terra_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -534,7 +545,8 @@
       "kind": "route",
       "connectsTo": [
         "meteor_falls",
-        "rustboro_city"
+        "rustboro_city",
+        "terra_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -550,7 +562,8 @@
       "kind": "route",
       "connectsTo": [
         "rustboro_city",
-        "rusturf_tunnel"
+        "rusturf_tunnel",
+        "terra_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -583,7 +596,8 @@
       "connectsTo": [
         "route_119",
         "route_123",
-        "mauville_city"
+        "mauville_city",
+        "terra_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -701,7 +715,8 @@
       "kind": "water_route",
       "connectsTo": [
         "shoal_cave",
-        "mossdeep_city"
+        "mossdeep_city",
+        "marine_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -735,7 +750,8 @@
       "connectsTo": [
         "mossdeep_city",
         "route_126",
-        "route_128"
+        "route_128",
+        "marine_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -769,7 +785,8 @@
       "kind": "water_route",
       "connectsTo": [
         "route_128",
-        "route_130"
+        "route_130",
+        "marine_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -1149,6 +1166,11 @@
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "pokemony-hoenn"
+      ],
+      "availableIn": [
+        "sapphire",
+        "emerald",
+        "alpha_sapphire"
       ]
     },
     {
@@ -1165,6 +1187,11 @@
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "pokemony-hoenn"
+      ],
+      "availableIn": [
+        "ruby",
+        "emerald",
+        "omega_ruby"
       ]
     },
     {
@@ -1173,7 +1200,8 @@
       "kind": "facility",
       "connectsTo": [
         "slateport_city",
-        "lilycove_city"
+        "lilycove_city",
+        "artisan_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -1220,6 +1248,138 @@
         "pokemony-hoenn"
       ],
       "dataStatus": "landmark_known_entrance_connections_pending_verification"
+    },
+    {
+      "id": "mirage_tower",
+      "name": "Mirage Tower",
+      "kind": "tower",
+      "connectsTo": [
+        "route_111"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_temporary_location_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "desert_underpass",
+      "name": "Desert Underpass",
+      "kind": "cave",
+      "connectsTo": [
+        "route_114"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_post_hall_of_fame_location_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "trainer_hill",
+      "name": "Trainer Hill",
+      "kind": "facility",
+      "connectsTo": [
+        "route_111"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_battle_facility_entrance_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "artisan_cave",
+      "name": "Artisan Cave",
+      "kind": "cave",
+      "connectsTo": [
+        "battle_frontier"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_battle_frontier_cave_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "altering_cave",
+      "name": "Altering Cave",
+      "kind": "cave",
+      "connectsTo": [
+        "route_103"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_accessible_after_hall_of_fame_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "marine_cave",
+      "name": "Marine Cave",
+      "kind": "cave",
+      "connectsTo": [
+        "route_105",
+        "route_125",
+        "route_127",
+        "route_129"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_dynamic_weather_location_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
+    },
+    {
+      "id": "terra_cave",
+      "name": "Terra Cave",
+      "kind": "cave",
+      "connectsTo": [
+        "route_114",
+        "route_115",
+        "route_116",
+        "route_118"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "emerald_exclusive_dynamic_weather_location_position_unverified",
+      "sourceIds": [
+        "bulbapedia-hoenn-region",
+        "bulbapedia-emerald-version"
+      ],
+      "availableIn": [
+        "emerald"
+      ]
     }
   ]
 }
