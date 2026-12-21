@@ -1,3 +1,11 @@
+## Audyt Hoenn — brakujące lokacje i korekta połączeń (2026-12-21)
+- Dodano 11 potwierdzonych lokacji: Island Cave, Ancient Tomb, Sealed Chamber, Southern Island, Mirage Island, Battle Tower (Ruby/Sapphire), Mossdeep Space Center, Sea Mauville, Secret Islet, Secret Meadow i Secret Shore.
+- Rozdzielono dostępność wersji: Battle Tower tylko Ruby/Sapphire; Mirage Island tylko Ruby/Sapphire/Emerald; Sea Mauville i trzy Secret Spots tylko Omega Ruby/Alpha Sapphire. Abandoned Ship ograniczono do Ruby/Sapphire/Emerald, ponieważ w ORAS zastępuje je Sea Mauville.
+- Dodano połączenia do właściwych tras i miast: Route 105, 108, 120, 126, 129, 130 i 134; Southern Island ma wpisane dwa potwierdzone sposoby dostępu (ferry z Lilycove w Gen III oraz fabularny dostęp z Route 118 w ORAS).
+- Usunięto błędne bezpośrednie połączenie Route 103 z Route 110. Wszystkie nowe i istniejące współrzędne pozostają unverified; nie dodano pinezek ani pozycji na mapie.
+- Źródła: Bulbapedia — Hoenn, Island Cave, Ancient Tomb, Sealed Chamber, Southern Island, Mirage Island, Battle Tower, Mossdeep Space Center, Sea Mauville, Secret Islet, Secret Meadow i Secret Shore. Faraway Island pominięto, ponieważ źródła klasyfikują ją jako lokację poza Hoenn, mimo że występuje w Emerald.
+- Kontrola struktury JSON i połączeń wykonana przed zapisem. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Mapy Hoenn — lokacje charakterystyczne dla Emerald (2026-12-21)
 - Dodano siedem lokacji: Mirage Tower, Desert Underpass, Trainer Hill, Artisan Cave, Altering Cave, Marine Cave i Terra Cave. Wszystkie są oznaczone jako dostępne w Emerald, a wpisy zachowują status współrzędnych `unverified`.
 - Dodano połączenia z odpowiednimi trasami i Battle Frontier. Marine Cave i Terra Cave mają wiele możliwych tras położenia i są opisane jako dynamiczne lokacje pogodowe; nie przypisano im jednego punktu na mapie.

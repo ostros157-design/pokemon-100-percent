@@ -30,6 +30,61 @@
       "id": "bulbapedia-emerald-version",
       "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald",
       "scope": "Emerald-exclusive areas, post-game access and version differences"
+    },
+    {
+      "id": "bulbapedia-island-cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Island_Cave",
+      "scope": "Island Cave location and Route 105 access"
+    },
+    {
+      "id": "bulbapedia-ancient-tomb",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Ancient_Tomb",
+      "scope": "Ancient Tomb location on Route 120"
+    },
+    {
+      "id": "bulbapedia-sealed-chamber",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sealed_Chamber",
+      "scope": "Sealed Chamber location and Route 134 access"
+    },
+    {
+      "id": "bulbapedia-southern-island",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Southern_Island",
+      "scope": "Southern Island access and game availability"
+    },
+    {
+      "id": "bulbapedia-mirage-island",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Mirage_Island_(Generation_III)",
+      "scope": "Mirage Island location on Route 130"
+    },
+    {
+      "id": "bulbapedia-battle-tower",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_(Hoenn)",
+      "scope": "Ruby/Sapphire Battle Tower location and ferry access"
+    },
+    {
+      "id": "bulbapedia-mossdeep-space-center",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Mossdeep_Space_Center",
+      "scope": "Mossdeep Space Center location within Mossdeep City"
+    },
+    {
+      "id": "bulbapedia-sea-mauville",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sea_Mauville",
+      "scope": "Sea Mauville location north of Route 108 and ORAS exclusivity"
+    },
+    {
+      "id": "bulbapedia-secret-islet",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Secret_Islet",
+      "scope": "Secret Islet and Route 126 underwater access"
+    },
+    {
+      "id": "bulbapedia-secret-meadow",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Secret_Meadow",
+      "scope": "Secret Meadow and Route 130 underwater access"
+    },
+    {
+      "id": "bulbapedia-secret-shore",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Secret_Shore",
+      "scope": "Secret Shore and Route 129 underwater access"
     }
   ],
   "locations": [
@@ -337,7 +392,6 @@
       "kind": "route",
       "connectsTo": [
         "oldale_town",
-        "route_110",
         "altering_cave"
       ],
       "localMapAsset": null,
@@ -373,7 +427,8 @@
       "connectsTo": [
         "route_104",
         "route_106",
-        "marine_cave"
+        "marine_cave",
+        "island_cave"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -423,7 +478,8 @@
       "connectsTo": [
         "route_107",
         "route_109",
-        "abandoned_ship"
+        "abandoned_ship",
+        "sea_mauville"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -455,7 +511,6 @@
       "kind": "route",
       "connectsTo": [
         "mauville_city",
-        "route_103",
         "slateport_city",
         "new_mauville"
       ],
@@ -631,7 +686,8 @@
       "connectsTo": [
         "fortree_city",
         "route_121",
-        "scorched_slab"
+        "scorched_slab",
+        "ancient_tomb"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -733,7 +789,8 @@
       "connectsTo": [
         "route_124",
         "route_127",
-        "sootopolis_city"
+        "sootopolis_city",
+        "secret_islet"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -786,7 +843,8 @@
       "connectsTo": [
         "route_128",
         "route_130",
-        "marine_cave"
+        "marine_cave",
+        "secret_shore"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -802,7 +860,9 @@
       "kind": "water_route",
       "connectsTo": [
         "route_129",
-        "route_131"
+        "route_131",
+        "mirage_island",
+        "secret_meadow"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -867,7 +927,8 @@
       "kind": "water_route",
       "connectsTo": [
         "route_133",
-        "slateport_city"
+        "slateport_city",
+        "sealed_chamber"
       ],
       "localMapAsset": null,
       "coordinateStatus": "unverified",
@@ -1151,6 +1212,11 @@
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "pokemony-hoenn"
+      ],
+      "availableIn": [
+        "ruby",
+        "sapphire",
+        "emerald"
       ]
     },
     {
@@ -1379,6 +1445,187 @@
       ],
       "availableIn": [
         "emerald"
+      ]
+    },
+    {
+      "id": "island_cave",
+      "name": "Island Cave",
+      "kind": "cave",
+      "connectsTo": [
+        "route_105"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-island-cave"
+      ]
+    },
+    {
+      "id": "ancient_tomb",
+      "name": "Ancient Tomb",
+      "kind": "ruins",
+      "connectsTo": [
+        "route_120"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-ancient-tomb"
+      ]
+    },
+    {
+      "id": "sealed_chamber",
+      "name": "Sealed Chamber",
+      "kind": "cave",
+      "connectsTo": [
+        "route_134"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-sealed-chamber"
+      ]
+    },
+    {
+      "id": "southern_island",
+      "name": "Southern Island",
+      "kind": "island",
+      "connectsTo": [
+        "lilycove_city",
+        "route_118"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-southern-island"
+      ]
+    },
+    {
+      "id": "mirage_island",
+      "name": "Mirage Island",
+      "kind": "island",
+      "connectsTo": [
+        "route_130"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-mirage-island"
+      ],
+      "availableIn": [
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    },
+    {
+      "id": "battle_tower",
+      "name": "Battle Tower",
+      "kind": "facility",
+      "connectsTo": [
+        "slateport_city",
+        "lilycove_city"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-battle-tower"
+      ],
+      "availableIn": [
+        "ruby",
+        "sapphire"
+      ]
+    },
+    {
+      "id": "mossdeep_space_center",
+      "name": "Mossdeep Space Center",
+      "kind": "building",
+      "connectsTo": [
+        "mossdeep_city"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-mossdeep-space-center"
+      ]
+    },
+    {
+      "id": "sea_mauville",
+      "name": "Sea Mauville",
+      "kind": "shipwreck",
+      "connectsTo": [
+        "route_108"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-sea-mauville"
+      ],
+      "availableIn": [
+        "omega_ruby",
+        "alpha_sapphire"
+      ]
+    },
+    {
+      "id": "secret_islet",
+      "name": "Secret Islet",
+      "kind": "island",
+      "connectsTo": [
+        "route_126"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-secret-islet"
+      ],
+      "availableIn": [
+        "omega_ruby",
+        "alpha_sapphire"
+      ]
+    },
+    {
+      "id": "secret_meadow",
+      "name": "Secret Meadow",
+      "kind": "island",
+      "connectsTo": [
+        "route_130"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-secret-meadow"
+      ],
+      "availableIn": [
+        "omega_ruby",
+        "alpha_sapphire"
+      ]
+    },
+    {
+      "id": "secret_shore",
+      "name": "Secret Shore",
+      "kind": "island",
+      "connectsTo": [
+        "route_129"
+      ],
+      "localMapAsset": null,
+      "coordinateStatus": "unverified",
+      "dataStatus": "landmark_connection_indexed_version_audit_pending",
+      "sourceIds": [
+        "bulbapedia-secret-shore"
+      ],
+      "availableIn": [
+        "omega_ruby",
+        "alpha_sapphire"
       ]
     }
   ]
