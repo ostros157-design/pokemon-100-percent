@@ -2036,6 +2036,71 @@ class _MapsScreenState extends State<MapsScreen> {
                                     ],
                                   ),
                                 ),
+                              ] else if (_selectedGameId == 'emerald') ...[
+                                const SizedBox(height: 12),
+                                Container(
+                                  width: double.infinity,
+                                  padding: const EdgeInsets.all(14),
+                                  decoration: BoxDecoration(
+                                    border: Border.all(
+                                      color: Theme.of(context).colorScheme.outlineVariant,
+                                    ),
+                                    borderRadius: BorderRadius.circular(12),
+                                  ),
+                                  child: Column(
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      const Row(
+                                        children: [
+                                          Icon(Icons.map_outlined),
+                                          SizedBox(width: 8),
+                                          Expanded(
+                                            child: Text(
+                                              'Mapa offline Hoenn — Pokémon Emerald',
+                                              style: TextStyle(fontWeight: FontWeight.w700),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                      const SizedBox(height: 8),
+                                      const Text(
+                                        'Mapa regionu Hoenn dla Pokémon Emerald. Na tym etapie pokazujemy oryginalną grafikę bez pinezek; pozycje lokacji, przedmiotów, trenerów i Pokémonów zostaną dodane dopiero po weryfikacji.',
+                                      ),
+                                      const SizedBox(height: 10),
+                                      ClipRRect(
+                                        borderRadius: BorderRadius.circular(10),
+                                        child: ColoredBox(
+                                          color: const Color(0xFFF0E9D6),
+                                          child: SizedBox(
+                                            height: 520,
+                                            width: double.infinity,
+                                            child: InteractiveViewer(
+                                              minScale: 0.5,
+                                              maxScale: 5,
+                                              boundaryMargin: const EdgeInsets.all(80),
+                                              child: Image.asset(
+                                                'assets/maps/gen3/emerald/Pokemon Emerald map.jpg',
+                                                width: 1100,
+                                                fit: BoxFit.contain,
+                                                errorBuilder: (context, error, stackTrace) =>
+                                                    const Center(
+                                                  child: Text(
+                                                    'Nie udało się wczytać mapy Pokémon Emerald.',
+                                                  ),
+                                                ),
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ),
+                                      const SizedBox(height: 8),
+                                      const Text(
+                                        'Przybliżaj i przesuwaj mapę gestami. Pinezki nie są jeszcze naniesione, ponieważ indeks Hoenn nie zawiera zweryfikowanych współrzędnych.',
+                                        style: TextStyle(fontSize: 12),
+                                      ),
+                                    ],
+                                  ),
+                                ),
                               ] else if (_selectedGameId == 'legends_arceus') ...[
                                 const SizedBox(height: 12),
                                 Container(
