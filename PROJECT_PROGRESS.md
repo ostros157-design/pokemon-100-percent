@@ -1,3 +1,8 @@
+## Mapy — podłączenie grafiki Pokémon Emerald (2026-12-21)
+- Podłączono plik `assets/maps/gen3/emerald/Pokemon Emerald map.jpg` jako lokalną mapę regionu Hoenn dla wybranej gry Pokémon Emerald. Grafika jest wyświetlana z możliwością przybliżania i przesuwania, a ścieżka została jawnie dodana do `pubspec.yaml`.
+- Na mapie nie dodano pinezek ani współrzędnych: wszystkie 73 wpisy indeksu Hoenn nadal mają status niezweryfikowanej pozycji. Nie zmieniono samej grafiki ani danych lokacji.
+- Zmiany wymagają sprawdzenia na urządzeniu; nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Wygląd aplikacji — globalne pikselowe tło (2026-11-12)
 - Dodano dekoracyjne tło dla stylu „Pełny Pixel Art”: delikatną siatkę pikselową oraz małe wzory w narożnikach.
 - Tło jest nakładane globalnie za nawigacją, a nie osobno na każdym ekranie; style Nowoczesny i Retro Pokémon zachowują dotychczasowe tła.
