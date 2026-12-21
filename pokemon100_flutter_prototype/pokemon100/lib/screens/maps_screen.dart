@@ -142,14 +142,12 @@ class _MapsScreenState extends State<MapsScreen> {
     final raw = _activeMapIndex?['locations'];
     if (raw is! List) return const <Map<String, dynamic>>[];
 
-    final isOriginalJohtoGame = {'gold_silver', 'crystal'}
-        .contains(_selectedGameId);
     return raw.whereType<Map<String, dynamic>>().where((location) {
       final availableIn = location['availableIn'];
-      if (availableIn is! List || availableIn.isEmpty) return true;
-      if (isOriginalJohtoGame) return false;
-      if (_selectedGameId == 'heart_gold_soul_silver') {
-        return availableIn.contains('heart_gold_soul_silver');
+      if (availableIn is List &&
+          availableIn.isNotEmpty &&
+          !availableIn.contains(_selectedGameId)) {
+        return false;
       }
       return true;
     }).toList(growable: false);

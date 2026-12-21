@@ -1,3 +1,8 @@
+## Mapy Hoenn — rozdzielenie obiektów zależnych od wersji gry (2026-12-21)
+- Uogólniono filtrowanie lokacji z polem `availableIn`, aby działało dla wszystkich regionów, a nie tylko dla Johto. W Hoenn Battle Frontier jest dostępny wyłącznie w Emerald, a Battle Resort wyłącznie w Omega Ruby / Alpha Sapphire.
+- Nie dodano współrzędnych ani pinezek; status pozycji obu obiektów pozostaje niezweryfikowany. Źródła: [Bulbapedia — Hoenn](https://bulbapedia.bulbagarden.net/wiki/Hoenn) i [Bulbapedia — Battle Frontier](https://bulbapedia.bulbagarden.net/wiki/Hoenn_Battle_Frontier).
+- Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Mapy — podłączenie grafiki Pokémon Emerald (2026-12-21)
 - Podłączono plik `assets/maps/gen3/emerald/Pokemon Emerald map.jpg` jako lokalną mapę regionu Hoenn dla wybranej gry Pokémon Emerald. Grafika jest wyświetlana z możliwością przybliżania i przesuwania, a ścieżka została jawnie dodana do `pubspec.yaml`.
 - Na mapie nie dodano pinezek ani współrzędnych: wszystkie 73 wpisy indeksu Hoenn nadal mają status niezweryfikowanej pozycji. Nie zmieniono samej grafiki ani danych lokacji.

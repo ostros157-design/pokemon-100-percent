@@ -1181,6 +1181,9 @@
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "pokemony-hoenn"
+      ],
+      "availableIn": [
+        "emerald"
       ]
     },
     {
@@ -1197,6 +1200,10 @@
       "sourceIds": [
         "bulbapedia-hoenn-region",
         "pokemony-hoenn"
+      ],
+      "availableIn": [
+        "omega_ruby",
+        "alpha_sapphire"
       ]
     },
     {
