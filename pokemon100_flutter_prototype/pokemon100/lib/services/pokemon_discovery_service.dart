@@ -24,9 +24,15 @@ class PokemonDiscoveryService {
 
     final preferences = await SharedPreferences.getInstance();
     final discovered = <String>{};
-    final validSpecies = pokemonList
-        .map((pokemon) => pokemon.name.trim().toLowerCase())
-        .toSet();
+    String normalizeSpeciesName(String value) => value
+        .trim()
+        .toLowerCase()
+        .replaceAll('’', "'")
+        .replaceAll('‘', "'");
+    final canonicalSpecies = <String, String>{
+      for (final pokemon in pokemonList)
+        normalizeSpeciesName(pokemon.name): pokemon.name.trim().toLowerCase(),
+    };
 
     for (final guide in guidesList.where((guide) => guide.gameId == gameId)) {
       final progressKey = 'guide_progress_${guide.gameId}_${guide.id}';
@@ -44,9 +50,9 @@ class PokemonDiscoveryService {
         // Nie przeszukuj swobodnego opisu ani pola pokemonMentions.
         final step = guide.steps[index];
         for (final name in [...step.pokemon, ...step.wildPokemonNoRate]) {
-          final normalizedName = name.trim().toLowerCase();
-          if (validSpecies.contains(normalizedName)) {
-            discovered.add(normalizedName);
+          final canonicalName = canonicalSpecies[normalizeSpeciesName(name)];
+          if (canonicalName != null) {
+            discovered.add(canonicalName);
           }
         }
       }
