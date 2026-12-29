@@ -35,9 +35,11 @@ class PokemonDiscoveryService {
           continue;
         }
 
-        // Tylko gatunki sklasyfikowane w danych jako spotkania dzikie.
-        // Pokémony z drużyn trenerów nie są przez to odkrywane.
-        for (final name in guide.steps[index].wildPokemon) {
+        // Odkryj gatunki jawnie przypisane do ukończonego kroku:
+        // spotkania dzikie, stałe spotkania, prezenty i Pokémony trenerów.
+        // Nie przeszukuj swobodnego opisu ani pola pokemonMentions.
+        final step = guide.steps[index];
+        for (final name in [...step.pokemon, ...step.wildPokemonNoRate]) {
           discovered.add(name.trim().toLowerCase());
         }
       }
