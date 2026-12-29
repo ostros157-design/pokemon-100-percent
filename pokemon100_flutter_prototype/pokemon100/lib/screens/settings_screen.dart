@@ -121,7 +121,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             builder: (context, enabled, _) => SwitchListTile(
               title: const Text('Animacje'),
               subtitle: const Text(
-                'Zapamiętuje preferencję animacji; obsługa w ekranach będzie wdrażana etapami.',
+                'Wyłącza animacje oparte na tickerach w interfejsie aplikacji.',
               ),
               value: enabled,
               onChanged: AppAppearance.setAnimationsEnabled,
