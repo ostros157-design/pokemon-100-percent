@@ -973,7 +973,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
         title: "Spotkania na Route 5 — trawa",
-        description: "W Pokémon: Let's Go, Pikachu! na Route 5 spotkasz na poziomach 11–16: Pidgey (20%), Rattata (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%), Psyduck (10%) i Abra (5%). Chansey pojawia się jako specjalny spawn bez stałego procentu. W Let's Go, Eevee! Growlithe zastępuje Vulpix.",
+        description: "W Pokémon: Let's Go, Pikachu! na Route 5 spotkasz na poziomach 11–16: Pidgey (20%), Rattata (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%), Psyduck (10%) i Abra (5%). Chansey pojawia się jako specjalny spawn bez stałego procentu. W Let's Go, Eevee! Growlithe jest zastąpiony przez Vulpix.",
         location: "Route 5 — wysoka trawa",
         pokemon: ["Pidgey", "Rattata", "Growlithe", "Jigglypuff", "Pidgeotto", "Psyduck", "Abra", "Chansey"],
         encounterRatesPercent: {
@@ -1003,7 +1003,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
         title: "Spotkania na Route 6 — trawa",
-        description: "Na Route 6 naziemne spotkania w Pokémon: Let's Go, Pikachu! obejmują poziomy 11–16: Pidgey (20%), Rattata (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%), Psyduck (10%) i Abra (5%). Chansey jest specjalnym spawnem bez opublikowanego stałego procentu. W wersji Eevee Growlithe zastępuje Vulpix.",
+        description: "Na Route 6 naziemne spotkania w Pokémon: Let's Go, Pikachu! obejmują poziomy 11–16: Pidgey (20%), Rattata (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%), Psyduck (10%) i Abra (5%). Chansey jest specjalnym spawnem bez opublikowanego stałego procentu. W wersji Eevee Growlithe jest zastąpiony przez Vulpix.",
         location: "Route 6 — wysoka trawa",
         pokemon: ["Pidgey", "Rattata", "Growlithe", "Jigglypuff", "Pidgeotto", "Psyduck", "Abra", "Chansey"],
         encounterRatesPercent: {
@@ -1300,7 +1300,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Celadon City i Team Rocket",
         title: "Spotkania na Route 7 — trawa",
-        description: "Na Route 7 w Pokémon: Let's Go, Pikachu! spotkasz na poziomach 22–27: Growlithe (19%), Pidgey (15%), Pidgeotto (15%), Rattata (15%), Raticate (15%), Jigglypuff (15%), Abra (4%), Arcanine (1%) i Kadabra (1%). Porygon jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Growlithe i Arcanine zastępują Vulpix i Ninetales.",
+        description: "Na Route 7 w Pokémon: Let's Go, Pikachu! spotkasz na poziomach 22–27: Growlithe (19%), Pidgey (15%), Pidgeotto (15%), Rattata (15%), Raticate (15%), Jigglypuff (15%), Abra (4%), Arcanine (1%) i Kadabra (1%). Porygon jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Growlithe i Arcanine są zastąpione przez Vulpix i Ninetales.",
         location: "Route 7 — wysoka trawa",
         pokemon: ["Growlithe", "Pidgey", "Pidgeotto", "Rattata", "Raticate", "Jigglypuff", "Abra", "Arcanine", "Kadabra", "Porygon"],
         encounterRatesPercent: {
@@ -1552,7 +1552,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
         title: "Spotkania na Route 12 — trawa",
-        description: "Na Route 12, na poziomach 31–36, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Krabby (15%), Farfetch'd (10%) i Kingler (5%). Chansey jest specjalnym spawnem bez stałego procentu. W wersji Eevee Oddish i Gloom zastępują Bellsprout i Weepinbell.",
+        description: "Na Route 12, na poziomach 31–36, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Krabby (15%), Farfetch'd (10%) i Kingler (5%). Chansey jest specjalnym spawnem bez stałego procentu. W wersji Eevee Oddish i Gloom są zastąpione przez Bellsprout i Weepinbell.",
         location: "Route 12 — wysoka trawa",
         pokemon: ["Pidgey", "Pidgeotto", "Oddish", "Gloom", "Krabby", "Farfetch'd", "Kingler", "Chansey"],
         encounterRatesPercent: {
@@ -1609,7 +1609,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
         title: "Spotkania na Route 13 — trawa",
-        description: "Na Route 13, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Krabby (15%), Farfetch'd (10%) i Kingler (5%). Chansey jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Gloom zastępują Bellsprout i Weepinbell.",
+        description: "Na Route 13, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Krabby (15%), Farfetch'd (10%) i Kingler (5%). Chansey jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Gloom są zastąpione przez Bellsprout i Weepinbell.",
         location: "Route 13 — wysoka trawa",
         pokemon: ["Pidgey", "Pidgeotto", "Oddish", "Gloom", "Krabby", "Farfetch'd", "Kingler", "Chansey"],
         encounterRatesPercent: {
