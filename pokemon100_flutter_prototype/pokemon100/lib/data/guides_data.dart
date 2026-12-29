@@ -844,7 +844,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Misty i druga odznaka",
         title: "Spotkania na Route 24 — trawa",
-        description: "Na Route 24, na poziomach 7–12, spotkasz Pidgey (30%), Venonat (30%), Oddish (20%) i Psyduck (20%). Squirtle pojawia się jako specjalny spawn bez stałego procentu. W Let's Go, Eevee! Oddish zastępuje Meowth i Bellsprout w tabeli wersji.",
+        description: "Na Route 24, na poziomach 7–12, spotkasz Pidgey (30%), Venonat (30%), Oddish (20%) i Psyduck (20%). Squirtle pojawia się jako specjalny spawn bez stałego procentu. Ta tabela przedstawia Let's Go, Pikachu! W Let's Go, Eevee! zamiast Oddish występują Meowth i Bellsprout.",
         location: "Route 24 — wysoka trawa",
         pokemon: ["Pidgey", "Venonat", "Oddish", "Psyduck", "Squirtle"],
         encounterRatesPercent: {
@@ -896,7 +896,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Misty i druga odznaka",
         title: "Spotkania na Route 25 — trawa",
-        description: "Na Route 25, na poziomach 9–14, spotkasz Pidgey (30%), Venonat (30%), Oddish (20%) i Psyduck (20%). Squirtle jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Oddish zastępuje Meowth i Bellsprout.",
+        description: "Na Route 25, na poziomach 9–14, spotkasz Pidgey (30%), Venonat (30%), Oddish (20%) i Psyduck (20%). Squirtle jest specjalnym spawnem bez stałego procentu. Ta tabela przedstawia Let's Go, Pikachu! W Let's Go, Eevee! zamiast Oddish występują Meowth i Bellsprout.",
         location: "Route 25 — wysoka trawa",
         pokemon: ["Pidgey", "Venonat", "Oddish", "Psyduck", "Squirtle"],
         encounterRatesPercent: {
@@ -1646,7 +1646,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
         title: "Spotkania na Route 14 — trawa",
-        description: "Na Route 14, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Venonat (15%), Venomoth (9%), Tauros (5%) i Scyther (1%). Chansey jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Gloom zastępują Bellsprout i Weepinbell, a Scyther jest zastąpiony przez Pinsir.",
+        description: "Na Route 14, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Venonat (15%), Venomoth (9%), Tauros (5%) i Scyther (1%). Chansey jest specjalnym spawnem bez stałego procentu. Ta tabela przedstawia Let's Go, Pikachu!: Oddish, Gloom i Scyther. W Let's Go, Eevee! odpowiadają im Bellsprout, Weepinbell i Pinsir.",
         location: "Route 14 — wysoka trawa",
         pokemon: ["Pidgey", "Pidgeotto", "Oddish", "Gloom", "Venonat", "Venomoth", "Tauros", "Scyther", "Chansey"],
         encounterRatesPercent: {
@@ -1678,7 +1678,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
         title: "Spotkania na Route 15 — trawa",
-        description: "Na Route 15, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Venonat (15%), Venomoth (9%), Tauros (5%) i Scyther (1%). Chansey jest specjalnym spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Gloom zastępują Bellsprout i Weepinbell, a Scyther jest zastąpiony przez Pinsir.",
+        description: "Na Route 15, na poziomach 33–38, spotkasz Pidgey (20%), Pidgeotto (20%), Oddish (15%), Gloom (15%), Venonat (15%), Venomoth (9%), Tauros (5%) i Scyther (1%). Chansey jest specjalnym spawnem bez stałego procentu. Ta tabela przedstawia Let's Go, Pikachu!: Oddish, Gloom i Scyther. W Let's Go, Eevee! odpowiadają im Bellsprout, Weepinbell i Pinsir.",
         location: "Route 15 — wysoka trawa",
         pokemon: ["Pidgey", "Pidgeotto", "Oddish", "Gloom", "Venonat", "Venomoth", "Tauros", "Scyther", "Chansey"],
         encounterRatesPercent: {
