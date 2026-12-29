@@ -581,7 +581,7 @@ const List<Guide> guidesList = [
         section: 'Viridian Forest i Pewter City',
         title: 'Zbadaj spotkania w Viridian Forest',
         description:
-            "W Pokémon: Let's Go, Pikachu! standardowe spotkania na poziomach 3–6 to Caterpie (25%), Weedle (24%), Pidgey (15%), Metapod (10%), Kakuna (10%), Oddish (10%), Pikachu (5%) i Butterfree (1%). Bulbasaur jest specjalnym rzadkim spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Butterfree są zastąpione przez Bellsprout (10%) i Beedrill (1%); pozostałe standardowe spotkania mają te same szanse.",
+            "W Pokémon: Let's Go, Pikachu! standardowe spotkania na poziomach 3–6 to Caterpie (25%), Weedle (24%), Pidgey (15%), Metapod (10%), Kakuna (10%), Oddish (10%), Pikachu (5%) i Butterfree (1%). Bulbasaur jest specjalnym rzadkim spawnem bez stałego procentu. W Let's Go, Eevee! tabela to: Weedle (25%), Caterpie (24%), Pidgey (15%), Metapod (10%), Kakuna (10%), Bellsprout (10%), Pikachu (5%) i Beedrill (1%).",
         location: 'Viridian Forest',
         pokemon: ['Caterpie', 'Weedle', 'Pidgey', 'Metapod', 'Kakuna', 'Oddish', 'Pikachu', 'Butterfree', 'Bulbasaur'],
         encounterRatesPercent: {
