@@ -169,7 +169,9 @@ class _PokedexScreenState extends State<PokedexScreen> {
       final matchesCaught = !_onlyCaught || _caughtPokemonIds.contains(pokemon.id);
       return matchesSearch && matchesTypes && matchesGame && matchesCaught;
     }).toList()..sort((a, b) {
-      if (_sortMode == 'name') return a.name.toLowerCase().compareTo(b.name.toLowerCase());
+      if (_sortMode == 'name' && _isRevealed(a) && _isRevealed(b)) {
+        return a.name.toLowerCase().compareTo(b.name.toLowerCase());
+      }
       if (_sortMode == 'reverse') return b.id.compareTo(a.id);
       return a.id.compareTo(b.id);
     });
