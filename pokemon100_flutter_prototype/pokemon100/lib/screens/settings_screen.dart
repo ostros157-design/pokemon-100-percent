@@ -14,8 +14,6 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
-  bool spoilers = false;
-  bool animations = true;
   bool _checkingUpdates = false;
 
   @override
@@ -107,18 +105,27 @@ class _SettingsScreenState extends State<SettingsScreen> {
             child: Text('Pozostałe ustawienia',
                 style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
           ),
-          SwitchListTile(
-            title: const Text('Pokazuj spoilery'),
-            subtitle: const Text(
-              'Pozwala wyświetlać informacje o późniejszych wydarzeniach.',
+          ValueListenableBuilder<bool>(
+            valueListenable: AppAppearance.showSpoilers,
+            builder: (context, enabled, _) => SwitchListTile(
+              title: const Text('Pokazuj spoilery'),
+              subtitle: const Text(
+                'Zapisuje zgodę na wyświetlanie informacji o późniejszych wydarzeniach.',
+              ),
+              value: enabled,
+              onChanged: AppAppearance.setShowSpoilers,
             ),
-            value: spoilers,
-            onChanged: (value) => setState(() => spoilers = value),
           ),
-          SwitchListTile(
-            title: const Text('Animacje'),
-            value: animations,
-            onChanged: (value) => setState(() => animations = value),
+          ValueListenableBuilder<bool>(
+            valueListenable: AppAppearance.animationsEnabled,
+            builder: (context, enabled, _) => SwitchListTile(
+              title: const Text('Animacje'),
+              subtitle: const Text(
+                'Zapamiętuje preferencję animacji; obsługa w ekranach będzie wdrażana etapami.',
+              ),
+              value: enabled,
+              onChanged: AppAppearance.setAnimationsEnabled,
+            ),
           ),
           const Divider(),
           const Padding(
