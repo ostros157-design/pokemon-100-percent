@@ -1,3 +1,9 @@
+## Ustawienia — globalne wyłączanie animacji (2026-12-29)
+- Podłączono przełącznik „Animacje” do głównego `MaterialApp`: zmiana jest obserwowana globalnie bez ponownego uruchamiania aplikacji.
+- Gdy animacje są wyłączone, aplikacja ustawia `MediaQuery.disableAnimations` i wyłącza `TickerMode` dla zawartości nawigatora. Obejmuje to animacje korzystające z tickerów, w tym wiele animacji kontrolowanych przez Fluttera.
+- Nie oznacza to automatycznego wyłączenia każdej możliwej animacji niestandardowej lub efektu niezależnego od tickerów; takie elementy wymagają osobnego audytu.
+- Zaktualizowano opis przełącznika w Ustawieniach. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Ustawienia — zapisywanie preferencji spoilerów i animacji (2026-12-29)
 - Przeniesiono ustawienia „Pokazuj spoilery” i „Animacje” do globalnego serwisu `AppAppearance` jako `ValueNotifier`y, z trwałym zapisem w `SharedPreferences`.
 - Wartości są odczytywane podczas startu aplikacji razem z pozostałymi ustawieniami; przełączniki w Ustawieniach od razu aktualizują stan i zapisują go na urządzeniu.
