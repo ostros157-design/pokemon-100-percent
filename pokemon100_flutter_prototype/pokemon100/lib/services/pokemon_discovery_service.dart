@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/guides_data.dart';
+import '../data/pokemon_data.dart';
 import 'app_appearance.dart';
 
 /// Odkrywa gatunki dopiero po ręcznym ukończeniu kroku poradnika.
@@ -23,6 +24,9 @@ class PokemonDiscoveryService {
 
     final preferences = await SharedPreferences.getInstance();
     final discovered = <String>{};
+    final validSpecies = pokemonList
+        .map((pokemon) => pokemon.name.trim().toLowerCase())
+        .toSet();
 
     for (final guide in guidesList.where((guide) => guide.gameId == gameId)) {
       final progressKey = 'guide_progress_${guide.gameId}_${guide.id}';
@@ -40,7 +44,10 @@ class PokemonDiscoveryService {
         // Nie przeszukuj swobodnego opisu ani pola pokemonMentions.
         final step = guide.steps[index];
         for (final name in [...step.pokemon, ...step.wildPokemonNoRate]) {
-          discovered.add(name.trim().toLowerCase());
+          final normalizedName = name.trim().toLowerCase();
+          if (validSpecies.contains(normalizedName)) {
+            discovered.add(normalizedName);
+          }
         }
       }
     }
