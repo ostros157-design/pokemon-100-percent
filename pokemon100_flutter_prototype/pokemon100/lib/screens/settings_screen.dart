@@ -110,7 +110,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             builder: (context, enabled, _) => SwitchListTile(
               title: const Text('Pokazuj spoilery'),
               subtitle: const Text(
-                'Zapisuje zgodę na wyświetlanie informacji o późniejszych wydarzeniach.',
+                'Pokazuje kroki poradnika oznaczone jako spoilery. Nieoznaczone treści pozostają widoczne.',
               ),
               value: enabled,
               onChanged: AppAppearance.setShowSpoilers,
