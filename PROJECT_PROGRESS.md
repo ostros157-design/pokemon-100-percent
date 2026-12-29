@@ -1,3 +1,12 @@
+## Audyt Let's Go — spotkania zależne od wersji na Route 24/25 i 14/15 (2026-12-29)
+- Zweryfikowano tabele spotkań dla obu wersji na Route 24, Route 25, Route 14 i Route 15. Poradnik w repozytorium jest obecnie przypisany do `lets_go_pikachu`, więc listy `pokemon` i procenty spotkań opisują wyłącznie wariant Pikachu.
+- Na Route 24/25 gatunki Meowth i Bellsprout z Let's Go, Eevee! pozostają w `pokemonMentions`, a nie w `pokemon` ani `wildPokemonNoRate`; nie są więc odkrywane przez serwis postępu poradnika. Squirtle, spotkania latające i wodne są wspólne dla obu wersji.
+- Na Route 14/15 listy `pokemon` oraz procenty opisują wariant Pikachu (Oddish, Gloom, Scyther). Wariant Eevee (Bellsprout, Weepinbell, Pinsir) pozostaje w `pokemonMentions`, poza automatycznym odkrywaniem. Chansey i spotkania latające są wspólne.
+- Poprawiono opisy Route 24/25 i 14/15, aby jednoznacznie wskazywały, że główna tabela dotyczy Let's Go, Pikachu!, a alternatywne gatunki dotyczą Let's Go, Eevee!. Nie zmieniano modelu `GuideStep`, ponieważ obecnie istnieje tylko poradnik Pikachu; dla osobnego poradnika Eevee należy dodać osobny zestaw danych albo jawne metadane wersji po audycie wpływu na UI i odkrywanie.
+- Źródła: [Serebii — Route 24](https://www.serebii.net/pokearth/kanto/route24.shtml), [Route 25](https://www.serebii.net/pokearth/kanto/route25.shtml), [Route 14](https://www.serebii.net/pokearth/kanto/route14.shtml), [Route 15](https://www.serebii.net/pokearth/kanto/route15.shtml). Tabele rozdzielają warianty Pikachu/Eevee i potwierdzają wspólne spotkania specjalne, latające oraz wodne.
+- Uwaga poza zakresem tego etapu: analogiczne sformułowanie wariantów wersji występuje też w opisie Route 13; nie zmieniano go.
+- Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+ 
 ## Ustawienia — globalne wyłączanie animacji (2026-12-29)
 - Podłączono przełącznik „Animacje” do głównego `MaterialApp`: zmiana jest obserwowana globalnie bez ponownego uruchamiania aplikacji.
 - Gdy animacje są wyłączone, aplikacja ustawia `MediaQuery.disableAnimations` i wyłącza `TickerMode` dla zawartości nawigatora. Obejmuje to animacje korzystające z tickerów, w tym wiele animacji kontrolowanych przez Fluttera.
