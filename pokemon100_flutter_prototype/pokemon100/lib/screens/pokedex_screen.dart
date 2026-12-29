@@ -160,7 +160,8 @@ class _PokedexScreenState extends State<PokedexScreen> {
               pokemon.id.toString().contains(_search)));
       final normalizedTypes = pokemon.types.map((type) => type.toLowerCase()).toSet();
       final matchesTypes = _selectedTypes.isEmpty ||
-          _selectedTypes.any((type) => normalizedTypes.contains(type.toLowerCase()));
+          (revealed &&
+              _selectedTypes.any((type) => normalizedTypes.contains(type.toLowerCase())));
       final matchesGame = _selectedGame == 'all' ||
           (_selectedGame == 'lets_go_pikachu' &&
               pokemon.id >= 1 &&
@@ -533,20 +534,21 @@ class _PokemonCard extends StatelessWidget {
               else
                 const Text('Nieodkryty', style: TextStyle(fontSize: 10)),
               const SizedBox(height: 2),
-              Wrap(
-                spacing: 3,
-                runSpacing: 0,
-                alignment: WrapAlignment.center,
-                children: pokemon.types.map((type) {
-                  return Chip(
-                    label: Text(type, style: const TextStyle(fontSize: 9)),
-                    visualDensity: VisualDensity.compact,
-                    materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    padding: EdgeInsets.zero,
-                    labelPadding: const EdgeInsets.symmetric(horizontal: 4),
-                  );
-                }).toList(),
-              ),
+              if (revealed)
+                Wrap(
+                  spacing: 3,
+                  runSpacing: 0,
+                  alignment: WrapAlignment.center,
+                  children: pokemon.types.map((type) {
+                    return Chip(
+                      label: Text(type, style: const TextStyle(fontSize: 9)),
+                      visualDensity: VisualDensity.compact,
+                      materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                      padding: EdgeInsets.zero,
+                      labelPadding: const EdgeInsets.symmetric(horizontal: 4),
+                    );
+                  }).toList(),
+                ),
             ],
           ),
         ),
