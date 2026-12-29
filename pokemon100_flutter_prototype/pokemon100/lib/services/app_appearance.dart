@@ -9,6 +9,8 @@ class AppAppearance {
   static const _textKey = 'appearance_text_color';
   static const _badgeKey = 'appearance_badge_color';
   static const _styleKey = 'appearance_visual_style';
+  static const _spoilersKey = 'settings_show_spoilers';
+  static const _animationsKey = 'settings_animations_enabled';
 
   static const visualStyles = <String, String>{
     'modern': 'Nowoczesny',
@@ -18,6 +20,8 @@ class AppAppearance {
   static final ValueNotifier<String> visualStyle = ValueNotifier<String>('modern');
 
   static final ValueNotifier<bool> darkBackground = ValueNotifier<bool>(false);
+  static final ValueNotifier<bool> showSpoilers = ValueNotifier<bool>(false);
+  static final ValueNotifier<bool> animationsEnabled = ValueNotifier<bool>(true);
   static final ValueNotifier<Color> textColor = ValueNotifier<Color>(const Color(0xFF202124));
   static final ValueNotifier<Color> badgeColor = ValueNotifier<Color>(const Color(0xFF2E7D32));
 
@@ -36,6 +40,8 @@ class AppAppearance {
   static Future<void> load() async {
     final prefs = await SharedPreferences.getInstance();
     darkBackground.value = prefs.getBool(_backgroundKey) ?? false;
+    showSpoilers.value = prefs.getBool(_spoilersKey) ?? false;
+    animationsEnabled.value = prefs.getBool(_animationsKey) ?? true;
     textColor.value = Color(prefs.getInt(_textKey) ?? const Color(0xFF202124).value);
     badgeColor.value = Color(prefs.getInt(_badgeKey) ?? const Color(0xFF2E7D32).value);
     final savedStyle = prefs.getString(_styleKey) ?? 'modern';
@@ -77,6 +83,18 @@ class AppAppearance {
     darkBackground.value = value;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(_backgroundKey, value);
+  }
+
+  static Future<void> setShowSpoilers(bool value) async {
+    showSpoilers.value = value;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_spoilersKey, value);
+  }
+
+  static Future<void> setAnimationsEnabled(bool value) async {
+    animationsEnabled.value = value;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_animationsKey, value);
   }
 
   static Future<void> setTextColor(Color value) async {
