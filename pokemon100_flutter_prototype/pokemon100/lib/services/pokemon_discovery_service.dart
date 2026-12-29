@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/guides_data.dart';
-import '../services/app_appearance.dart';
+import 'app_appearance.dart';
 
 /// Odkrywa gatunki dopiero po ręcznym ukończeniu kroku poradnika.
 class PokemonDiscoveryService {
