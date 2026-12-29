@@ -5,6 +5,7 @@ import '../models/guide.dart';
 import '../services/app_appearance.dart';
 import '../widgets/pixel_icon.dart';
 import '../widgets/guide_step_card.dart';
+import '../services/pokemon_discovery_service.dart';
 
 class GuideScreen extends StatefulWidget {
   final Guide guide;
@@ -232,6 +233,7 @@ class _GuideScreenState extends State<GuideScreen> {
               }
             });
             await _saveProgress();
+            PokemonDiscoveryService.notifyProgressChanged();
           },
         ),
       );
