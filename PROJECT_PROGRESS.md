@@ -1,3 +1,4 @@
+- Doprecyzowanie tabeli Viridian Forest po ponownym sprawdzeniu: w Let's Go, Eevee! Caterpie i Weedle mają zamienione wartości procentowe względem wersji Pikachu (Weedle 25%, Caterpie 24%); pełna tabela Eevee została wpisana w opisie, bez mieszania jej z listą odkrywalną poradnika Pikachu.
 ## Uzupełnienie audytu różnic drużyny rywala (2026-12-29)
 - Dodano pierwszą walkę Trace’a w laboratorium w Pallet Town: w poradniku Let's Go, Pikachu! rywal używa Eevee Lv.6, a Pikachu z Let's Go, Eevee! pozostaje wzmianką wariantu.
 - Uzupełniono walkę Trace’a na S.S. Anne: w wersji Pikachu jego drużyna zawiera Pidgeotto Lv.20, Oddish Lv.20 i Eevee Lv.21; w wersji Eevee ostatniego Pokémona zastępuje Pikachu Lv.21. Gatunki wersji alternatywnej są zapisane w `pokemonMentions`.
