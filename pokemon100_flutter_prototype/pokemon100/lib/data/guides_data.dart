@@ -553,6 +553,7 @@ const List<Guide> guidesList = [
           "Caterpie": 15,
           "Weedle": 15,
         },
+        pokemonMentions: ["Bellsprout"],
       ),
       GuideStep(
         section: "Pallet Town, Route 1 i Route 2",
@@ -972,18 +973,20 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
         title: "Spotkania na Route 5 — trawa",
-        description: "W Pokémon: Let's Go, Pikachu! na Route 5 spotkasz na poziomach 11–16: Rattata (30%), Pidgey (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%) i Abra (5%). Chansey pojawia się jako specjalny spawn; źródło nie podaje stałego procentu. W Let's Go, Eevee! Growlithe zastępuje Vulpix.",
+        description: "W Pokémon: Let's Go, Pikachu! na Route 5 spotkasz na poziomach 11–16: Pidgey (20%), Rattata (20%), Growlithe (20%), Jigglypuff (15%), Pidgeotto (10%), Psyduck (10%) i Abra (5%). Chansey pojawia się jako specjalny spawn bez stałego procentu. W Let's Go, Eevee! Growlithe zastępuje Vulpix.",
         location: "Route 5 — wysoka trawa",
-        pokemon: ["Rattata", "Pidgey", "Growlithe", "Jigglypuff", "Pidgeotto", "Abra", "Chansey"],
+        pokemon: ["Pidgey", "Rattata", "Growlithe", "Jigglypuff", "Pidgeotto", "Psyduck", "Abra", "Chansey"],
         encounterRatesPercent: {
-          "Rattata": 30,
           "Pidgey": 20,
+          "Rattata": 20,
           "Growlithe": 20,
           "Jigglypuff": 15,
           "Pidgeotto": 10,
+          "Psyduck": 10,
           "Abra": 5,
         },
         wildPokemonNoRate: ["Chansey"],
+        pokemonMentions: ["Vulpix"],
       ),
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
@@ -1013,6 +1016,7 @@ const List<Guide> guidesList = [
           "Abra": 5,
         },
         wildPokemonNoRate: ["Chansey"],
+        pokemonMentions: ["Vulpix"],
       ),
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
@@ -1278,6 +1282,7 @@ const List<Guide> guidesList = [
           "Kadabra": 1,
         },
         wildPokemonNoRate: ["Chansey"],
+        pokemonMentions: ["Vulpix", "Ninetales"],
       ),
       GuideStep(
         section: "Celadon City i Team Rocket",
@@ -1310,6 +1315,7 @@ const List<Guide> guidesList = [
           "Kadabra": 1,
         },
         wildPokemonNoRate: ["Porygon"],
+        pokemonMentions: ["Vulpix", "Ninetales"],
       ),
       GuideStep(
         section: "Celadon City i Team Rocket",
@@ -1559,6 +1565,7 @@ const List<Guide> guidesList = [
           "Kingler": 5,
         },
         wildPokemonNoRate: ["Chansey"],
+        pokemonMentions: ["Bellsprout", "Weepinbell"],
       ),
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
@@ -1615,6 +1622,7 @@ const List<Guide> guidesList = [
           "Kingler": 5,
         },
         wildPokemonNoRate: ["Chansey"],
+        pokemonMentions: ["Bellsprout", "Weepinbell"],
       ),
       GuideStep(
         section: "Fuchsia City i piąta odznaka",
@@ -1888,7 +1896,7 @@ const List<Guide> guidesList = [
         title: "Spotkania na Route 21 — trawa",
         description: "Na Route 21, na poziomach 37–42, spotkasz Pidgeotto (20%), Raticate (20%), Tangela (15%), Gloom (14%), Pidgey (10%), Rattata (10%), Oddish (10%) i Vileplume (1%). W Let's Go, Eevee! Gloom, Oddish i Vileplume są zastąpione przez Weepinbell, Bellsprout i Victreebel. Chansey jest specjalnym spawnem bez stałego procentu.",
         location: "Route 21 — wysoka trawa",
-        pokemon: ["Pidgeotto", "Raticate", "Tangela", "Gloom", "Weepinbell", "Pidgey", "Rattata", "Oddish", "Bellsprout", "Vileplume", "Victreebel", "Chansey"],
+        pokemon: ["Pidgeotto", "Raticate", "Tangela", "Gloom", "Pidgey", "Rattata", "Oddish", "Vileplume", "Chansey"],
         encounterRatesPercent: {
           "Pidgeotto": 20,
           "Raticate": 20,
@@ -1948,7 +1956,7 @@ const List<Guide> guidesList = [
         title: "Spotkania w Pokémon Mansion — tabela główna",
         description: "W Pokémon Mansion, na poziomach 39–44, wersja Let's Go, Pikachu! ma Grimer (30%), Rattata (20%), Raticate (20%), Muk (10%), Magmar (10%) i Ditto (10%). W Let's Go, Eevee! Grimer i Muk są zastąpione przez Koffing i Weezing. Chansey jest specjalnym spawnem bez stałego procentu.",
         location: "Pokémon Mansion — główna tabela",
-        pokemon: ["Grimer", "Koffing", "Rattata", "Raticate", "Muk", "Weezing", "Magmar", "Ditto", "Chansey"],
+        pokemon: ["Grimer", "Rattata", "Raticate", "Muk", "Magmar", "Ditto", "Chansey"],
         encounterRatesPercent: {
           "Grimer": 30,
           "Rattata": 20,
@@ -1963,9 +1971,9 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Cinnabar Island i szósta odznaka",
         title: "Spotkania w Pokémon Mansion — druga tabela",
-        description: "Druga tabela spotkań Pokémon Mansion, na poziomach 39–44, obejmuje Grimer (40%), Rattata (20%), Raticate (20%), Magmar (14%), Muk (5%) i Ditto (1%). W Let's Go, Eevee! Grimer i Muk zastępują Koffing i Weezing.",
+        description: "Druga tabela spotkań Pokémon Mansion w Let's Go, Pikachu!, na poziomach 39–44, obejmuje Grimer (40%), Rattata (20%), Raticate (20%), Magmar (14%), Muk (5%) i Ditto (1%). W Let's Go, Eevee! Grimer i Muk są zastąpione przez Koffing i Weezing.",
         location: "Pokémon Mansion — druga tabela",
-        pokemon: ["Grimer", "Koffing", "Rattata", "Raticate", "Magmar", "Muk", "Weezing", "Ditto"],
+        pokemon: ["Grimer", "Rattata", "Raticate", "Magmar", "Muk", "Ditto"],
         encounterRatesPercent: {
           "Grimer": 40,
           "Rattata": 20,
@@ -1994,7 +2002,7 @@ const List<Guide> guidesList = [
         title: "Spotkania w Power Plant",
         description: "W Power Plant, na poziomach 37–42, wersja Let's Go, Pikachu! ma Grimer (25%), Magnemite (23%), Voltorb (23%), Electabuzz (14%), Magneton (5%), Muk (5%) i Electrode (5%). W Let's Go, Eevee! Grimer i Muk są zastąpione przez Koffing i Weezing. Chansey jest specjalnym spawnem bez stałego procentu.",
         location: "Power Plant — wnętrze",
-        pokemon: ["Grimer", "Koffing", "Magnemite", "Voltorb", "Electabuzz", "Magneton", "Muk", "Electrode", "Weezing", "Chansey"],
+        pokemon: ["Grimer", "Magnemite", "Voltorb", "Electabuzz", "Magneton", "Muk", "Electrode", "Chansey"],
         encounterRatesPercent: {
           "Grimer": 25,
           "Magnemite": 23,
