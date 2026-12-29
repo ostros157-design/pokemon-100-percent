@@ -527,6 +527,15 @@ const List<Guide> guidesList = [
       ),
       GuideStep(
         section: 'Pallet Town, Route 1 i Route 2',
+        title: 'Pokonaj Trace’a w laboratorium',
+        description: "Po otrzymaniu Pokédexu Trace wyzwie cię na pierwszą walkę. W Let's Go, Pikachu! używa Eevee na poziomie 6; w Let's Go, Eevee! jego partnerem w tej walce jest Pikachu na poziomie 6.",
+        location: 'Pallet Town — laboratorium Profesora Oaka',
+        trainers: ['Trace'],
+        pokemon: ['Eevee'],
+        pokemonMentions: ['Pikachu'],
+      ),
+      GuideStep(
+        section: 'Pallet Town, Route 1 i Route 2',
         title: 'Przygotuj drużynę',
         description:
             'Przed dalszą podróżą złap kilka Pokémonów i zdobądź trochę doświadczenia. Nie musisz jeszcze tworzyć ostatecznej drużyny.',
@@ -1075,7 +1084,10 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
         title: "18. S.S. Anne",
-        description: "Wejdź na statek S.S. Anne, korzystając z biletu otrzymanego od Billa.\nNa statku znajdziesz:\n• wielu trenerów;\n• przedmioty;\n• kapitana;\n• pokoje pasażerów.\nPrzeszukaj wszystkie dostępne pomieszczenia.\nPokonuj trenerów i zbieraj przedmioty.\nNa statku spotkasz również swojego rywala — Trace'a.\nPo walkach dotrzyj do kapitana.\nKapitan nauczy twojego partnera Secret Technique Chop Down.\nDzięki tej technice możesz usuwać małe drzewa blokujące przejścia.\nPo opuszczeniu statku S.S. Anne odpłynie, dlatego przed wyjściem zbierz wszystkie dostępne przedmioty.",
+        description: "Wejdź na statek S.S. Anne, korzystając z biletu otrzymanego od Billa.\nNa statku znajdziesz:\n• wielu trenerów;\n• przedmioty;\n• kapitana;\n• pokoje pasażerów.\nPrzeszukaj wszystkie dostępne pomieszczenia.\nPokonuj trenerów i zbieraj przedmioty.\nNa statku spotkasz również swojego rywala — Trace'a. W wersji Pikachu jego drużyna obejmuje Pidgeotto Lv.20, Oddish Lv.20 i Pikachu Lv.21; w wersji Eevee ostatniego Pokémona zastępuje Eevee Lv.21.\nPo walkach dotrzyj do kapitana.\nKapitan nauczy twojego partnera Secret Technique Chop Down.\nDzięki tej technice możesz usuwać małe drzewa blokujące przejścia.\nPo opuszczeniu statku S.S. Anne odpłynie, dlatego przed wyjściem zbierz wszystkie dostępne przedmioty.",
+        trainers: ["Trace"],
+        pokemon: ["Pidgeotto", "Oddish", "Pikachu"],
+        pokemonMentions: ["Eevee"],
       ),
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
@@ -1389,6 +1401,15 @@ const List<Guide> guidesList = [
       ),
       GuideStep(
         section: "Diglett's Cave i Lavender Town",
+        title: "Pokonaj Trace’a w Pokémon Tower",
+        description: "Na 2F Pokémon Tower Trace wyzywa cię na walkę. W Let's Go, Pikachu! używa Pidgeotto Lv.27, Gloom Lv.27 i Jolteona Lv.28; w Let's Go, Eevee! Jolteon jest zastąpiony przez Raichu Lv.28.",
+        location: "Pokémon Tower — 2F",
+        trainers: ["Trace"],
+        pokemon: ["Pidgeotto", "Gloom", "Jolteon"],
+        pokemonMentions: ["Raichu"],
+      ),
+      GuideStep(
+        section: "Diglett's Cave i Lavender Town",
         title: "Spotkania w Pokémon Tower — piętra 3F–4F",
         description: "Na piętrach 3F–4F Pokémon Tower spotkania na poziomach 27–32 zmieniają się: Gastly (75%), Cubone (10%), Zubat (5%), Golbat (5%) i Haunter (5%).",
         location: "Pokémon Tower — 3F–4F",
@@ -1547,6 +1568,15 @@ const List<Guide> guidesList = [
         section: "Saffron City i Silph Co.",
         title: "34. Silph Co.",
         description: "Wejdź do Silph Co.\nPrzejdź przez kolejne piętra, korzystając z teleportów i kart dostępu.\nZnajdziesz:\n• pracowników firmy;\n• członków Team Rocket;\n• przedmioty;\n• trenerów;\n• zamknięte pomieszczenia.\nZbieraj Card Key i otwieraj kolejne drzwi.\nSpotkasz również Blue.\nNa wyższych piętrach dojdzie do kolejnej walki z rywalem.",
+      ),
+      GuideStep(
+        section: "Saffron City i Silph Co.",
+        title: "Wspomóż Trace’a w walce z Archerem",
+        description: "Podczas wydarzeń w Silph Co. Trace dołącza do walki podwójnej przeciwko Archerowi. W Let's Go, Pikachu! jego drużyna obejmuje Cubone Lv.36, Pidgeot Lv.36, Gloom Lv.36 i Jolteona Lv.37; w Let's Go, Eevee! Jolteon jest zastąpiony przez Raichu Lv.37.",
+        location: "Silph Co.",
+        trainers: ["Trace", "Archer"],
+        pokemon: ["Cubone", "Pidgeot", "Gloom", "Jolteon"],
+        pokemonMentions: ["Raichu"],
       ),
       GuideStep(
         section: "Saffron City i Silph Co.",
@@ -2251,6 +2281,7 @@ const List<Guide> guidesList = [
         description: "Po pokonaniu Elite Four zmierzysz się z Championem Trace’em. W wersji Let’s Go, Pikachu! używa: Pidgeot Lv.56 (Mega Ewoluuje na początku walki), Vileplume Lv.56, Marowak Lv.56, Rapidash Lv.56, Slowbro Lv.56 i Jolteon Lv.57. Pidgeotite umożliwia Mega Ewolucję Pidgeota; Jolteon jest partnerową końcową ewolucją w wersji Pikachu. W Let’s Go, Eevee! ostatni Pokémon Trace’a jest Raichu. Po zwycięstwie zostaniesz Championem Kanto, a drużyna zostanie zapisana w Hall of Fame.",
         trainers: ["Champion Trace"],
         pokemon: ["Pidgeot", "Vileplume", "Marowak", "Rapidash", "Slowbro", "Jolteon"],
+        pokemonMentions: ["Raichu"],
       ),
       GuideStep(
         section: "Post-Game",
