@@ -6721,7 +6721,7 @@ Kontrola repozytorium: 64 lokacje, 30 lokacji z tabelami spotkań, 222 grupy spo
 ### Odkrywanie Pokémonów przez ukończone kroki poradnika — 2026-12-29
 - Dodano `PokemonDiscoveryService`, który odczytuje zapisany postęp poradników dla aktualnie wybranej gry i odkrywa gatunki z ręcznie ukończonych kroków.
 - Ukończenie lub odznaczenie kroku odświeża Pokédex bez ponownego uruchamiania ekranu. Cofnięcie ukończenia kroku cofa też odkrycie, o ile Pokémon nie jest już złapany.
-- W trybie bez spoilerów nieodkryte wpisy pokazują wyłącznie typ, znak zapytania i status „Nieodkryty”; kliknięcie pokazuje okno z samym typem. Nazwa, sprite i szczegóły pozostają ukryte.
+- W trybie bez spoilerów nieodkryte wpisy pokazują znak zapytania i status „Nieodkryty”; typ jest ujawniany dopiero po kliknięciu. Nazwa, sprite i szczegóły pozostają ukryte. Filtr typu nie ujawnia ani nie filtruje nieodkrytych gatunków.
 - Włączenie „Pokazuj spoilery” pokazuje wszystkie wpisy niezależnie od postępu poradnika. Złapanie i odkrycie pozostają osobnymi statusami; złapany Pokémon pozostaje widoczny.
-- Odkrywanie wykorzystuje gatunki jawnie przypisane w polu `pokemon` ukończonego kroku, więc obejmuje spotkania dzikie, stałe spotkania, prezenty i Pokémony używane przez trenerów. Nie przeszukuje swobodnego opisu ani pola `pokemonMentions`.
+- Odkrywanie wykorzystuje gatunki jawnie przypisane w polach `pokemon` i `wildPokemonNoRate` ukończonego kroku. Nazwy są sprawdzane względem National Pokédex (1–1025), aby wpisy z błędnymi nazwami postaci NPC, np. Archie/Steven/Wallace/Wally, nie trafiały do zbioru odkrytych. Nie przeszukuje swobodnego opisu ani pola `pokemonMentions`.
 - Nie zmieniano istniejących danych poradników ani statusów złapania. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK; wymagany jest test na urządzeniu, szczególnie dla przełączania trybu spoilerów i cofania ukończenia kroku.
