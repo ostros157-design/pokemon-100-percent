@@ -19,6 +19,34 @@ class GuideStepCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: AppAppearance.showSpoilers,
+      builder: (context, showSpoilers, _) {
+        if (step.isSpoiler && !showSpoilers) {
+          return Card(
+            margin: const EdgeInsets.only(bottom: 8),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  const Icon(Icons.visibility_off_outlined),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      'Spoiler ukryty. Włącz „Pokazuj spoilery” w ustawieniach, aby zobaczyć ten krok.',
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        }
+        return _buildVisibleCard(context);
+      },
+    );
+  }
+
+  Widget _buildVisibleCard(BuildContext context) {
     final pixel = AppAppearance.visualStyle.value == 'pixel';
     final borderColor = Theme.of(context).dividerColor.withValues(alpha: 0.75);
     return Card(
