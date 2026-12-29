@@ -1,3 +1,12 @@
+## Uzupełnienie audytu różnic drużyny rywala (2026-12-29)
+- Dodano pierwszą walkę Trace’a w laboratorium w Pallet Town: w poradniku Let's Go, Pikachu! rywal używa Eevee Lv.6, a Pikachu z Let's Go, Eevee! pozostaje wzmianką wariantu.
+- Uzupełniono walkę Trace’a na S.S. Anne: w wersji Pikachu jego drużyna zawiera Pidgeotto Lv.20, Oddish Lv.20 i Eevee Lv.21; w wersji Eevee ostatniego Pokémona zastępuje Pikachu Lv.21. Gatunki wersji alternatywnej są zapisane w `pokemonMentions`.
+- Dodano brakującą walkę Trace’a na 2F Pokémon Tower: Jolteon Lv.28 w wersji Pikachu, Raichu Lv.28 w wersji Eevee.
+- Dodano wspólną walkę podwójną Trace’a z Archerem w Silph Co.: Cubone Lv.36, Pidgeot Lv.36, Gloom Lv.36 i Jolteon/Raichu Lv.37 zależnie od wersji.
+- W kroku Champion Trace dodano Raichu jako wzmiankę wariantu Eevee; lista odkrywalna poradnika Pikachu nadal zawiera Jolteona.
+- Źródło drużyn rywala: [Serebii — Rival](https://www.serebii.net/letsgopikachueevee/rival.shtml). Potwierdzenie wspólnych tabel spotkań Pokémon Tower i wariantów rywala: [Serebii — Pokémon Tower](https://www.serebii.net/pokearth/kanto/pokemontower.shtml).
+- Nie zmieniano modelu `GuideStep`, UI, map ani współrzędnych. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+ 
 ## Audyt wersji w lokacjach Kanto poza trasami (2026-12-29)
 - Viridian Forest: uzupełniono brakującą tabelę spotkań Let's Go, Pikachu! (Caterpie 25%, Weedle 24%, Pidgey 15%, Metapod 10%, Kakuna 10%, Oddish 10%, Pikachu 5%, Butterfree 1%; poziomy 3–6) oraz dodano Bulbasaura jako rzadki spawn bez stałego procentu. Alternatywy Let's Go, Eevee! (Bellsprout i Beedrill) umieszczono w `pokemonMentions`, aby nie odkrywały się jako spotkania wariantu Pikachu.
 - Vermilion City: dodano zadanie NPC zależne od wersji. W poradniku Pikachu złapanie pięciu Growlithe daje Persiana; w Eevee pięć Meowthów daje Arcanine. Persian przypisano jako cel kroku, a Arcanine pozostawiono jako wzmiankę alternatywnej wersji.
