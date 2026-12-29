@@ -50,6 +50,8 @@ List<String> get trainerPokemon => pokemon
 
 final List<String> items;
 final bool optional;
+/// Marks this step as containing story or progression spoilers.
+final bool isSpoiler;
 
 const GuideStep({
 required this.title,
@@ -63,6 +65,7 @@ this.wildPokemonNoRate = const [],
 this.pokemonMentions = const [],
 this.items = const [],
 this.optional = false,
+this.isSpoiler = false,
 });
 }
 
