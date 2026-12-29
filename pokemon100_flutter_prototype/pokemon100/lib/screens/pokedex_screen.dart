@@ -2,6 +2,7 @@ import 'dart:async';
 import 'package:cached_network_image/cached_network_image.dart';
 import '../services/pokemon_sprite_cache.dart';
 import '../services/app_appearance.dart';
+import '../services/pokemon_discovery_service.dart';
 import '../widgets/pixel_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -24,6 +25,7 @@ class _PokedexScreenState extends State<PokedexScreen> {
   String _selectedGame = 'all';
   final Set<int> _shinyPokemonIds = <int>{};
   final Set<int> _caughtPokemonIds = <int>{};
+  Set<String> _discoveredPokemonNames = <String>{};
   bool _onlyCaught = false;
   bool _showSearchOptions = false;
   String _sortMode = 'number';
@@ -42,6 +44,8 @@ class _PokedexScreenState extends State<PokedexScreen> {
   void initState() {
     super.initState();
     _loadSavedState();
+    AppAppearance.showSpoilers.addListener(_handleDiscoveryChanged);
+    PokemonDiscoveryService.revision.addListener(_handleDiscoveryChanged);
 
     _searchController.addListener(() {
       setState(() {
@@ -82,6 +86,41 @@ class _PokedexScreenState extends State<PokedexScreen> {
       _caughtPokemonIds..clear()..addAll(caught);
       _shinyPokemonIds..clear()..addAll(shiny);
     });
+    await _refreshDiscoveredPokemon();
+  }
+
+  void _handleDiscoveryChanged() {
+    if (mounted) setState(() {});
+    _refreshDiscoveredPokemon();
+  }
+
+  Future<void> _refreshDiscoveredPokemon() async {
+    final discovered = await PokemonDiscoveryService.loadDiscoveredPokemon(
+      gameId: _activeGameId,
+    );
+    if (!mounted) return;
+    setState(() => _discoveredPokemonNames = discovered);
+  }
+
+  bool _isRevealed(Pokemon pokemon) =>
+      AppAppearance.showSpoilers.value ||
+      _caughtPokemonIds.contains(pokemon.id) ||
+      _discoveredPokemonNames.contains(pokemon.name.trim().toLowerCase());
+
+  void _showHiddenPokemonType(Pokemon pokemon) {
+    showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Nieodkryty Pokémon'),
+        content: Text('Typ: ${pokemon.types.join(' / ')}'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext),
+            child: const Text('Zamknij'),
+          ),
+        ],
+      ),
+    );
   }
 
   Future<void> _saveIds(String base, Set<int> ids) async {
@@ -107,15 +146,18 @@ class _PokedexScreenState extends State<PokedexScreen> {
 
   @override
   void dispose() {
+    AppAppearance.showSpoilers.removeListener(_handleDiscoveryChanged);
+    PokemonDiscoveryService.revision.removeListener(_handleDiscoveryChanged);
     _searchController.dispose();
     super.dispose();
   }
 
   List<Pokemon> get _filteredPokemon {
     return pokemonList.where((pokemon) {
+      final revealed = _isRevealed(pokemon);
       final matchesSearch = _search.isEmpty ||
-          pokemon.name.toLowerCase().contains(_search) ||
-          pokemon.id.toString().contains(_search);
+          (revealed && (pokemon.name.toLowerCase().contains(_search) ||
+              pokemon.id.toString().contains(_search)));
       final normalizedTypes = pokemon.types.map((type) => type.toLowerCase()).toSet();
       final matchesTypes = _selectedTypes.isEmpty ||
           _selectedTypes.any((type) => normalizedTypes.contains(type.toLowerCase()));
@@ -403,8 +445,13 @@ class _PokedexScreenState extends State<PokedexScreen> {
                       return _PokemonCard(
                         pokemon: currentPokemon,
                         caught: _caughtPokemonIds.contains(currentPokemon.id),
+                        revealed: _isRevealed(currentPokemon),
                         onToggleCaught: () => _toggleCaught(currentPokemon.id),
                         onTap: () {
+                          if (!_isRevealed(currentPokemon)) {
+                            _showHiddenPokemonType(currentPokemon);
+                            return;
+                          }
                           Navigator.push(
                             context,
                             MaterialPageRoute(
@@ -428,19 +475,21 @@ class _PokedexScreenState extends State<PokedexScreen> {
 class _PokemonCard extends StatelessWidget {
   final Pokemon pokemon;
   final bool caught;
+  final bool revealed;
   final VoidCallback onToggleCaught;
   final VoidCallback onTap;
 
   const _PokemonCard({
     required this.pokemon,
     required this.caught,
+    required this.revealed,
     required this.onToggleCaught,
     required this.onTap,
   });
 
   @override
   Widget build(BuildContext context) {
-    unawaited(PokemonSpriteCache.prefetchPair(pokemon.id));
+    if (revealed) unawaited(PokemonSpriteCache.prefetchPair(pokemon.id));
     return Card(
       elevation: 2,
       clipBehavior: Clip.antiAlias,
@@ -454,7 +503,7 @@ class _PokemonCard extends StatelessWidget {
               SizedBox(
                 width: 76,
                 height: 76,
-                child: CachedNetworkImage(
+                child: revealed ? CachedNetworkImage(
                     cacheManager: PokemonSpriteCache.manager,
                     imageUrl: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemon.id}.png',
                     fit: BoxFit.contain,
@@ -467,17 +516,20 @@ class _PokemonCard extends StatelessWidget {
                     ),
                     errorWidget: (context, url, error) =>
                         const Icon(Icons.catching_pokemon, size: 42),
-                  ),
+                  ) : const Center(child: Icon(Icons.help_outline, size: 42)),
               ),
               const SizedBox(height: 4),
               Text(
-                pokemon.name,
+                revealed ? pokemon.name : '???',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
               ),
-              Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(caught ? Icons.check_circle : Icons.add_circle_outline, size: 16, color: caught ? Colors.green : null), const SizedBox(width: 3), Text(caught ? 'Złapany' : 'Nie złapany', style: const TextStyle(fontSize: 10)), IconButton(tooltip: caught ? 'Oznacz jako niezłapany' : 'Oznacz jako złapany', onPressed: onToggleCaught, visualDensity: VisualDensity.compact, constraints: const BoxConstraints(minWidth: 28, minHeight: 28), padding: EdgeInsets.zero, icon: Icon(caught ? Icons.check_circle : Icons.add_circle_outline, size: 16))]),
+              if (revealed)
+                Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(caught ? Icons.check_circle : Icons.add_circle_outline, size: 16, color: caught ? Colors.green : null), const SizedBox(width: 3), Text(caught ? 'Złapany' : 'Nie złapany', style: const TextStyle(fontSize: 10)), IconButton(tooltip: caught ? 'Oznacz jako niezłapany' : 'Oznacz jako złapany', onPressed: onToggleCaught, visualDensity: VisualDensity.compact, constraints: const BoxConstraints(minWidth: 28, minHeight: 28), padding: EdgeInsets.zero, icon: Icon(caught ? Icons.check_circle : Icons.add_circle_outline, size: 16))])
+              else
+                const Text('Nieodkryty', style: TextStyle(fontSize: 10)),
               const SizedBox(height: 2),
               Wrap(
                 spacing: 3,
