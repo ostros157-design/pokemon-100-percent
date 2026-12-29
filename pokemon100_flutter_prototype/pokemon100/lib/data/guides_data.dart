@@ -570,11 +570,23 @@ const List<Guide> guidesList = [
       ),
       GuideStep(
         section: 'Viridian Forest i Pewter City',
-        title: 'Eksploruj Viridian Forest',
+        title: 'Zbadaj spotkania w Viridian Forest',
         description:
-            'Przejdź przez Viridian Forest. Warto złapać Pokémony dostępne w lesie i zebrać znajdujące się tam przedmioty.',
+            "W Pokémon: Let's Go, Pikachu! standardowe spotkania na poziomach 3–6 to Caterpie (25%), Weedle (24%), Pidgey (15%), Metapod (10%), Kakuna (10%), Oddish (10%), Pikachu (5%) i Butterfree (1%). Bulbasaur jest specjalnym rzadkim spawnem bez stałego procentu. W Let's Go, Eevee! Oddish i Butterfree są zastąpione przez Bellsprout (10%) i Beedrill (1%); pozostałe standardowe spotkania mają te same szanse.",
         location: 'Viridian Forest',
-        pokemon: ['Caterpie', 'Metapod', 'Pikachu'],
+        pokemon: ['Caterpie', 'Weedle', 'Pidgey', 'Metapod', 'Kakuna', 'Oddish', 'Pikachu', 'Butterfree', 'Bulbasaur'],
+        encounterRatesPercent: {
+          'Caterpie': 25,
+          'Weedle': 24,
+          'Pidgey': 15,
+          'Metapod': 10,
+          'Kakuna': 10,
+          'Oddish': 10,
+          'Pikachu': 5,
+          'Butterfree': 1,
+        },
+        wildPokemonNoRate: ['Bulbasaur'],
+        pokemonMentions: ['Bellsprout', 'Beedrill'],
       ),
       GuideStep(
         section: 'Pewter City i pierwsza odznaka',
@@ -1051,6 +1063,14 @@ const List<Guide> guidesList = [
         section: "Route 5, Route 6 i Vermilion City",
         title: "17. Vermilion City",
         description: "Vermilion City jest portowym miastem.\nZnajdziesz tutaj:\n• Pokémon Gym;\n• port;\n• S.S. Anne;\n• Pokémon Fan Club;\n• Pokémon Center;\n• sklepy i domy mieszkańców.\nW Pokémon Fan Club porozmawiaj z przewodniczącym klubu.\nPo wysłuchaniu jego historii otrzymasz nagrodę.",
+      ),
+      GuideStep(
+        section: "Route 5, Route 6 i Vermilion City",
+        title: "Zdobądź Persiana za złapanie pięciu Growlithe",
+        description: "W Vermilion City porozmawiaj z mężczyzną, który pyta, czy wolisz Growlithe czy Meowth. W Let's Go, Pikachu! wybierz Growlithe i złap pięć sztuk; w nagrodę otrzymasz Persiana na poziomie 16. W Let's Go, Eevee! zadanie wymaga pięciu Meowthów, a nagrodą jest Arcanine. To prezent zależny od wersji, nie dzikie spotkanie.",
+        location: "Vermilion City",
+        pokemon: ["Persian"],
+        pokemonMentions: ["Arcanine"],
       ),
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
@@ -2460,7 +2480,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Wersjonowe wyłączności",
         title: "86. Pokémony z Let's Go Eevee",
-        description: "Następujące Pokémony wymagają wymiany z Let's Go Eevee lub innej dostępnej metody:\n• Ekans;\n• Arbok;\n• Vulpix;\n• Ninetales;\n• Meowth;\n• Persian;\n• Bellsprout;\n• Weepinbell;\n• Victreebel;\n• Koffing;\n• Weezing;\n• Pinsir.\nNie oznaczaj ich jako dostępnych na zwykłych dzikich trasach Let's Go Pikachu.",
+        description: "Poniższe gatunki są wyłącznościami Let's Go, Eevee! w dzikich spotkaniach i nie występują na zwykłych dzikich trasach wersji Pikachu:\n• Ekans;\n• Arbok;\n• Vulpix;\n• Ninetales;\n• Meowth;\n• Persian;\n• Bellsprout;\n• Weepinbell;\n• Victreebel;\n• Koffing;\n• Weezing;\n• Pinsir.\nW Let's Go, Pikachu! możesz jednak zdobyć Persiana jako nagrodę za zadanie w Vermilion City. Pozostałe gatunki wymagają wymiany lub transferu z Pokémon GO.",
         pokemonMentions: ["Ekans", "Arbok", "Pikachu", "Vulpix", "Ninetales", "Meowth", "Persian", "Bellsprout", "Weepinbell", "Victreebel", "Koffing", "Weezing", "Pinsir", "Eevee"],
 
         pokemon: ["Ekans", "Arbok", "Vulpix", "Ninetales", "Meowth", "Persian", "Bellsprout", "Weepinbell", "Victreebel", "Koffing", "Weezing", "Pinsir"],
@@ -2469,7 +2489,7 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Wersjonowe wyłączności",
         title: "87. Alolan Forms",
-        description: "W grze można zdobyć Alolan Forms przez wymiany z NPC.\nWarto poszukać mieszkańców, którzy proponują wymianę zwykłego Pokémona na jego alolańską formę.\nDostępne są między innymi:\n• Alolan Rattata;\n• Alolan Raticate;\n• Alolan Raichu;\n• Alolan Sandshrew;\n• Alolan Sandslash;\n• Alolan Vulpix;\n• Alolan Ninetales;\n• Alolan Diglett;\n• Alolan Dugtrio;\n• Alolan Meowth;\n• Alolan Persian;\n• Alolan Geodude;\n• Alolan Graveler;\n• Alolan Golem;\n• Alolan Grimer;\n• Alolan Muk;\n• Alolan Exeggutor;\n• Alolan Marowak.\nNiektóre wymiany są zależne od wersji.",
+        description: "Alolańskie formy zdobywa się przez powtarzalne wymiany z NPC (lub transfer z Pokémon GO). W obu wersjach dostępne są Alolan Rattata/Raticate, Geodude/Graveler/Golem, Diglett/Dugtrio, Raichu, Exeggutor i Marowak. Wyłączności wymian wersji Pikachu to Alolan Sandshrew/Sandslash oraz Grimer/Muk; w wersji Eevee są to Alolan Vulpix/Ninetales oraz Meowth/Persian. Formy ewoluują z otrzymanych alolańskich Pokémonów, jeśli dotyczy. Ten poradnik opisuje wersję Pikachu, więc jej wymiany to Sandshrew i Grimer.",
         pokemonMentions: ["Rattata", "Raticate", "Raichu", "Sandshrew", "Sandslash", "Vulpix", "Ninetales", "Diglett", "Dugtrio", "Meowth", "Persian", "Geodude", "Graveler", "Golem", "Grimer", "Muk", "Exeggutor", "Marowak"],
 
         pokemon: ["Rattata", "Raticate", "Raichu", "Sandshrew", "Sandslash", "Vulpix", "Ninetales", "Diglett", "Dugtrio", "Meowth", "Persian", "Geodude", "Graveler", "Golem", "Grimer", "Muk", "Exeggutor", "Marowak"],
