@@ -6723,5 +6723,5 @@ Kontrola repozytorium: 64 lokacje, 30 lokacji z tabelami spotkań, 222 grupy spo
 - Ukończenie lub odznaczenie kroku odświeża Pokédex bez ponownego uruchamiania ekranu. Cofnięcie ukończenia kroku cofa też odkrycie, o ile Pokémon nie jest już złapany.
 - W trybie bez spoilerów nieodkryte wpisy pokazują wyłącznie typ, znak zapytania i status „Nieodkryty”; kliknięcie pokazuje okno z samym typem. Nazwa, sprite i szczegóły pozostają ukryte.
 - Włączenie „Pokazuj spoilery” pokazuje wszystkie wpisy niezależnie od postępu poradnika. Złapanie i odkrycie pozostają osobnymi statusami; złapany Pokémon pozostaje widoczny.
-- Odkrywanie wykorzystuje wyłącznie pola `wildPokemon` w danych poradników (spotkania dzikie, w tym jawnie sklasyfikowane spotkania bez procentów). Pokémony przypisane wyłącznie do drużyn trenerów nie są automatycznie odkrywane.
+- Odkrywanie wykorzystuje gatunki jawnie przypisane w polu `pokemon` ukończonego kroku, więc obejmuje spotkania dzikie, stałe spotkania, prezenty i Pokémony używane przez trenerów. Nie przeszukuje swobodnego opisu ani pola `pokemonMentions`.
 - Nie zmieniano istniejących danych poradników ani statusów złapania. Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK; wymagany jest test na urządzeniu, szczególnie dla przełączania trybu spoilerów i cofania ukończenia kroku.
