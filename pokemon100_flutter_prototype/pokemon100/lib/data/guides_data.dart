@@ -1084,10 +1084,10 @@ const List<Guide> guidesList = [
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
         title: "18. S.S. Anne",
-        description: "Wejdź na statek S.S. Anne, korzystając z biletu otrzymanego od Billa.\nNa statku znajdziesz:\n• wielu trenerów;\n• przedmioty;\n• kapitana;\n• pokoje pasażerów.\nPrzeszukaj wszystkie dostępne pomieszczenia.\nPokonuj trenerów i zbieraj przedmioty.\nNa statku spotkasz również swojego rywala — Trace'a. W wersji Pikachu jego drużyna obejmuje Pidgeotto Lv.20, Oddish Lv.20 i Pikachu Lv.21; w wersji Eevee ostatniego Pokémona zastępuje Eevee Lv.21.\nPo walkach dotrzyj do kapitana.\nKapitan nauczy twojego partnera Secret Technique Chop Down.\nDzięki tej technice możesz usuwać małe drzewa blokujące przejścia.\nPo opuszczeniu statku S.S. Anne odpłynie, dlatego przed wyjściem zbierz wszystkie dostępne przedmioty.",
+        description: "Wejdź na statek S.S. Anne, korzystając z biletu otrzymanego od Billa.\nNa statku znajdziesz:\n• wielu trenerów;\n• przedmioty;\n• kapitana;\n• pokoje pasażerów.\nPrzeszukaj wszystkie dostępne pomieszczenia.\nPokonuj trenerów i zbieraj przedmioty.\nNa statku spotkasz również swojego rywala — Trace'a. W wersji Pikachu jego drużyna obejmuje Pidgeotto Lv.20, Oddish Lv.20 i Eevee Lv.21; w wersji Eevee ostatniego Pokémona zastępuje Pikachu Lv.21.\nPo walkach dotrzyj do kapitana.\nKapitan nauczy twojego partnera Secret Technique Chop Down.\nDzięki tej technice możesz usuwać małe drzewa blokujące przejścia.\nPo opuszczeniu statku S.S. Anne odpłynie, dlatego przed wyjściem zbierz wszystkie dostępne przedmioty.",
         trainers: ["Trace"],
-        pokemon: ["Pidgeotto", "Oddish", "Pikachu"],
-        pokemonMentions: ["Eevee"],
+        pokemon: ["Pidgeotto", "Oddish", "Eevee"],
+        pokemonMentions: ["Pikachu"],
       ),
       GuideStep(
         section: "Route 5, Route 6 i Vermilion City",
