@@ -1,3 +1,9 @@
+## Ustawienia — zapisywanie preferencji spoilerów i animacji (2026-12-29)
+- Przeniesiono ustawienia „Pokazuj spoilery” i „Animacje” do globalnego serwisu `AppAppearance` jako `ValueNotifier`y, z trwałym zapisem w `SharedPreferences`.
+- Wartości są odczytywane podczas startu aplikacji razem z pozostałymi ustawieniami; przełączniki w Ustawieniach od razu aktualizują stan i zapisują go na urządzeniu.
+- To etap zapamiętywania preferencji. Filtrowanie spoilerów w treści oraz globalne wyłączanie animacji nie zostały jeszcze podłączone do ekranów, dlatego interfejs nie obiecuje, że te efekty są już aktywne.
+- Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
+
 ## Audyt Hoenn — połączenia zależne od wersji w ekranie mapy (2026-12-21)
 - Uzupełniono dwustronne połączenie Route 112 ↔ Mt. Chimney, w tym dostęp do szczytu kolejką linową.
 - Dodano jawne wyjątki dla przejścia Route 122 ↔ Route 123: połączenie jest zablokowane w Omega Ruby i Alpha Sapphire, ale pozostaje dostępne w Ruby, Sapphire i Emerald.
