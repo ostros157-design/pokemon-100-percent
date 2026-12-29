@@ -212,11 +212,27 @@ class _PokemonGuideAppState extends State<PokemonGuideApp> {
                     ),
                   ),
                   builder: (context, child) {
-                    if (!isPixel || child == null) return child ?? const SizedBox.shrink();
-                    return PixelBackdrop(
-                      accentColor: badgeColor,
-                      backgroundColor: background,
-                      child: child,
+                    final appContent = !isPixel || child == null
+                        ? child ?? const SizedBox.shrink()
+                        : PixelBackdrop(
+                            accentColor: badgeColor,
+                            backgroundColor: background,
+                            child: child,
+                          );
+                    return ValueListenableBuilder<bool>(
+                      valueListenable: AppAppearance.animationsEnabled,
+                      builder: (context, animationsEnabled, _) {
+                        final mediaQuery = MediaQuery.of(context).copyWith(
+                          disableAnimations: !animationsEnabled,
+                        );
+                        return MediaQuery(
+                          data: mediaQuery,
+                          child: TickerMode(
+                            enabled: animationsEnabled,
+                            child: appContent,
+                          ),
+                        );
+                      },
                     );
                   },
                   home: const HomeScreen(),
