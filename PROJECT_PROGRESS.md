@@ -6709,3 +6709,11 @@ Kontrola repozytorium: 64 lokacje, 30 lokacji z tabelami spotkań, 222 grupy spo
 - Dodano własny kształt ramki z „pikselowymi schodkami” i zastosowano go w motywie Pixel Art dla kart, przycisków, chipów, kafelków listy, okien dialogowych, arkuszy dolnych, SnackBarów, menu, pól tekstowych i przycisków akcji.
 - Styl Retro Pokémon zachowuje osobne, proste kanciaste ramki bez schodkowego obrysu; styl Nowoczesny nadal używa zaokrągleń. Wybór stylu pozostaje zapisywany.
 - Pixel Art nadal korzysta z ogólnodostępnego kroju monospace, a nie dedykowanego fontu pixel; nie dodano jeszcze własnych ikon, teł ani animacji. Nie uruchomiono testów Flutter, Analyzer ani APK.
+
+
+### Obsługa oznaczonych spoilerów w poradnikach — 2026-12-29
+- Dodano do modelu `GuideStep` jawne pole `isSpoiler`, domyślnie `false`, aby istniejące poradniki zachowały dotychczasową widoczność i nie zostały automatycznie oznaczone.
+- Karta kroku obserwuje globalne ustawienie `AppAppearance.showSpoilers`. Gdy ustawienie jest wyłączone, krok z `isSpoiler: true` pokazuje komunikat zamiast treści; po włączeniu ustawienia pełna zawartość kroku pojawia się od razu.
+- Zaktualizowano opis przełącznika w Ustawieniach, aby jasno wskazywał, że dotyczy wyłącznie oznaczonych kroków.
+- Żadne istniejące kroki nie zostały oznaczone jako spoilery, ponieważ ich klasyfikacja wymaga osobnej weryfikacji. Funkcja jest gotowa do użycia przez dodanie `isSpoiler: true` w wybranym `GuideStep`.
+- Nie uruchomiono Flutter Analyzer, testów ani kompilacji APK.
