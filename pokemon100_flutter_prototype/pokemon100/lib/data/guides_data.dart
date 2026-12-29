@@ -1127,6 +1127,8 @@ const List<Guide> guidesList = [
         title: "21. Diglett's Cave",
         description: "W jaskini występują:\n• Diglett;\n• Dugtrio.\nDugtrio jest silniejszą, rozwiniętą formą Digletta.\nPo przejściu przez jaskinię dotrzesz do Route 2.\nW tej okolicy można skorzystać z Chop Down, aby dostać się do wcześniej niedostępnych miejsc.\nWarto wrócić do Viridian Forest i sprawdzić, czy nie ominąłeś przedmiotów.",
         pokemonMentions: ["Diglett", "Dugtrio"],
+
+        pokemon: ["Diglett", "Dugtrio"],
       ),
       GuideStep(
         section: "Diglett's Cave i Lavender Town",
@@ -1250,6 +1252,8 @@ const List<Guide> guidesList = [
         title: "23. Rock Tunnel",
         description: "Wejdź do Rock Tunnel.\nTo duża, ciemna jaskinia.\nW środku znajdziesz:\n• Zubat;\n• Geodude;\n• Onix;\n• Machop;\n• inne Pokémony charakterystyczne dla jaskini.\nPrzejdź przez kolejne pomieszczenia.\nWykorzystaj Secret Technique Light Up the Darkness, aby rozświetlić jaskinię.\nPokonuj trenerów i zbieraj przedmioty.\nPo wyjściu z tunelu dotrzesz do Lavender Town.",
         pokemonMentions: ["Zubat", "Machop", "Geodude", "Onix"],
+
+        pokemon: ["Zubat", "Machop", "Geodude", "Onix"],
       ),
       GuideStep(
         section: "Diglett's Cave i Lavender Town",
@@ -1529,6 +1533,8 @@ const List<Guide> guidesList = [
         title: "36. Fighting Dojo",
         description: "Odwiedź Fighting Dojo.\nPokonaj trenerów specjalizujących się w Pokémonach typu Fighting.\nPo zwycięstwie możesz wybrać jednego z dwóch Pokémonów:\n• Hitmonlee;\n• Hitmonchan.\nDrugi Pokémon będzie wymagał wymiany lub innej dostępnej metody zdobycia.",
         pokemonMentions: ["Hitmonlee", "Hitmonchan"],
+
+        pokemon: ["Hitmonlee", "Hitmonchan"],
       ),
       GuideStep(
         section: "Saffron City i Silph Co.",
@@ -1866,12 +1872,16 @@ const List<Guide> guidesList = [
         title: "44. Seafoam Islands",
         description: "Seafoam Islands to jaskinie położone na wodzie.\nPrzejdź przez labirynt z głazami i prądami wody.\nW środku znajdziesz:\n• Pokémony typu Water;\n• Pokémony typu Ice;\n• przedmioty;\n• Articuno.",
         pokemonMentions: ["Articuno"],
+
+        pokemon: ["Articuno"],
       ),
       GuideStep(
         section: "Sea Routes i Seafoam Islands",
         title: "45. Articuno",
         description: "Na końcu Seafoam Islands znajdziesz legendarnego Pokémona Articuno.\nPoziom: 50.\nNajpierw musisz pokonać go w walce w ograniczonym czasie. Po zwycięstwie możesz rozpocząć łapanie.\nPrzed spotkaniem zapisz grę.\nWarto mieć:\n• Ultra Balle;\n• Golden Razz Berries;\n• odpowiednio przygotowaną drużynę.\nArticuno jest Pokémonem typu Ice/Flying.\nPo złapaniu możesz kontynuować podróż.",
         pokemonMentions: ["Articuno"],
+
+        pokemon: ["Articuno"],
       ),
       GuideStep(
         section: "Sea Routes i Seafoam Islands",
@@ -1930,6 +1940,8 @@ const List<Guide> guidesList = [
         title: "47. Pokémon Lab",
         description: "Odwiedź Pokémon Lab.\nMożesz tutaj ożywiać skamieliny zdobyte w Mt. Moon.\n• Dome Fossil — Kabuto\n• Helix Fossil — Omanyte\n• Old Amber — Aerodactyl\nWażne:\n• Old Amber możesz zdobyć w Pewter City;\n• Aerodactyl jest Pokémonem typu Rock/Flying;\n• skamieliny wymagają oddania ich odpowiedniemu naukowcowi.",
         pokemonMentions: ["Omanyte", "Kabuto", "Aerodactyl"],
+
+        pokemon: ["Omanyte", "Kabuto", "Aerodactyl"],
       ),
       GuideStep(
         section: "Cinnabar Island i szósta odznaka",
@@ -2012,12 +2024,16 @@ const List<Guide> guidesList = [
         title: "50. Power Plant",
         description: "Udaj się do Route 10 i skorzystaj z Sea Skim, aby dotrzeć do Power Plant.\nWewnątrz znajdziesz wiele Pokémonów typu Electric.\nPrzeszukaj wszystkie pomieszczenia.\nNa końcu znajduje się Zapdos.",
         pokemonMentions: ["Zapdos"],
+
+        pokemon: ["Zapdos"],
       ),
       GuideStep(
         section: "Power Plant i legendarne Pokémony",
         title: "51. Zapdos",
         description: "Poziom: 50.\nZapdos jest Pokémonem typu Electric/Flying.\nTak jak w przypadku pozostałych legendarnych ptaków:\n1) Zapisz grę.\n2) Rozpocznij walkę.\n3) Pokonaj Zapdosa w określonym czasie.\n4) Po zwycięstwie rozpocznij łapanie.\nPo złapaniu Zapdosa możesz kontynuować eksplorację.",
         pokemonMentions: ["Zapdos"],
+
+        pokemon: ["Zapdos"],
       ),
       GuideStep(
         section: "Power Plant i legendarne Pokémony",
@@ -2165,6 +2181,8 @@ const List<Guide> guidesList = [
         title: "57. Moltres",
         description: "Na drodze do Pokémon League spotkasz legendarnego Moltresa.\nPoziom: 50.\nMoltres jest Pokémonem typu Fire/Flying.\nTak jak w przypadku Articuno i Zapdosa:\n• zapisz grę;\n• pokonaj go w ograniczonym czasie;\n• rozpocznij łapanie po zwycięstwie.\nPo złapaniu kontynuuj podróż.",
         pokemonMentions: ["Articuno", "Moltres"],
+
+        pokemon: ["Moltres"],
       ),
       GuideStep(
         section: "Elite Four i Champion",
@@ -2274,6 +2292,8 @@ const List<Guide> guidesList = [
         title: "64. Cerulean Cave",
         description: "Po pokonaniu Elite Four wróć do Cerulean City.\nW północno-zachodniej części miasta znajduje się wejście do Cerulean Cave.\nWejdź do środka.\nJaskinia jest przeznaczona dla doświadczonych trenerów.\nZnajdziesz tu:\n• rzadkie Pokémony;\n• przedmioty;\n• silnych przeciwników;\n• Mewtwo.",
         pokemonMentions: ["Mewtwo"],
+
+        pokemon: ["Mewtwo"],
         optional: true,
       ),
       GuideStep(
@@ -2281,6 +2301,8 @@ const List<Guide> guidesList = [
         title: "65. Mewtwo",
         description: "Na końcu Cerulean Cave spotkasz Mewtwo.\nPoziom: 70.\nMewtwo jest Pokémonem typu Psychic.\nPrzed walką zapisz grę.\nW trakcie spotkania Mewtwo może aktywować barierę, która czasowo uniemożliwia używanie Poké Balli i Berries.\nPokonaj Mewtwo w walce, a następnie rozpocznij łapanie.\nPo złapaniu Mewtwo spotkasz Green.",
         pokemonMentions: ["Mewtwo"],
+
+        pokemon: ["Mewtwo"],
         optional: true,
       ),
       GuideStep(
@@ -2389,6 +2411,8 @@ const List<Guide> guidesList = [
         title: "81. Mew",
         description: "Mew nie występuje na dzikich trasach ani w GO Park. Jedyną metodą w samej grze jest odbiór Mew z Poké Ball Plus przez menu Communicate → Mystery Gifts → Get with a Poké Ball Plus. Można przenieść Mew tylko jeden raz do jednej kopii gry. Po transferze Mew znika z akcesorium; usunięcie zapisu gry oznacza utratę Mew i nie pozwala odebrać go ponownie z tego samego Poké Ball Plus. Do odbioru wymagane jest połączenie z internetem.",
         pokemonMentions: ["Mew"],
+
+        pokemon: ["Mew"],
         optional: true,
       ),
       GuideStep(
@@ -2396,6 +2420,8 @@ const List<Guide> guidesList = [
         title: "82. Meltan",
         description: "Meltan zdobywa się przez Pokémon GO, a nie przez dzikie spotkanie w Kanto. Po pierwszym wysłaniu kompatybilnego Pokémona z Pokémon GO do GO Park otrzymasz Mystery Box w Pokémon GO. Otwórz ją w Pokémon GO, złap pojawiające się Meltany, a następnie wyślij Meltana do GO Park w Fuchsia City i złap go w Let's Go. Transfer z Pokémon GO do Let's Go jest jednokierunkowy — Pokémon nie wróci do Pokémon GO. Mew, Pokémony cieni, oczyszczone i część specjalnych/eventowych Pokémonów nie kwalifikują się do transferu.",
         pokemonMentions: ["Meltan"],
+
+        pokemon: ["Meltan"],
         optional: true,
       ),
       GuideStep(
@@ -2403,6 +2429,8 @@ const List<Guide> guidesList = [
         title: "83. Melmetal",
         description: "Melmetal ewoluuje z Meltana wyłącznie w Pokémon GO. Zbierz 400 Meltan Candy, wybierz Meltana w Pokémon GO i użyj opcji Evolution. Następnie wyślij Melmetala do GO Park w Fuchsia City i złap go w Let's Go. Nie da się ewoluować Meltana w Melmetala bezpośrednio w Let's Go. Transfer do Let's Go jest jednokierunkowy.",
         pokemonMentions: ["Meltan", "Melmetal"],
+
+        pokemon: ["Meltan", "Melmetal"],
         optional: true,
       ),
       GuideStep(
@@ -2417,6 +2445,8 @@ const List<Guide> guidesList = [
         title: "85. Pokémony dostępne tylko w Let's Go Pikachu",
         description: "W tej wersji można znaleźć między innymi:\n• Sandshrew;\n• Sandslash;\n• Oddish;\n• Gloom;\n• Vileplume;\n• Mankey;\n• Primeape;\n• Growlithe;\n• Arcanine;\n• Grimer;\n• Muk;\n• Scyther.\nWersja Let's Go Pikachu ma również specjalnego partnera Pikachu.\nNiektóre Pokémony można zdobyć przez wymianę z inną wersją.",
         pokemonMentions: ["Pikachu", "Sandshrew", "Sandslash", "Oddish", "Gloom", "Vileplume", "Mankey", "Primeape", "Growlithe", "Arcanine", "Grimer", "Muk", "Scyther"],
+
+        pokemon: ["Pikachu", "Sandshrew", "Sandslash", "Oddish", "Gloom", "Vileplume", "Mankey", "Primeape", "Growlithe", "Arcanine", "Grimer", "Muk", "Scyther"],
         optional: true,
       ),
       GuideStep(
@@ -2424,6 +2454,8 @@ const List<Guide> guidesList = [
         title: "86. Pokémony z Let's Go Eevee",
         description: "Następujące Pokémony wymagają wymiany z Let's Go Eevee lub innej dostępnej metody:\n• Ekans;\n• Arbok;\n• Vulpix;\n• Ninetales;\n• Meowth;\n• Persian;\n• Bellsprout;\n• Weepinbell;\n• Victreebel;\n• Koffing;\n• Weezing;\n• Pinsir.\nNie oznaczaj ich jako dostępnych na zwykłych dzikich trasach Let's Go Pikachu.",
         pokemonMentions: ["Ekans", "Arbok", "Pikachu", "Vulpix", "Ninetales", "Meowth", "Persian", "Bellsprout", "Weepinbell", "Victreebel", "Koffing", "Weezing", "Pinsir", "Eevee"],
+
+        pokemon: ["Ekans", "Arbok", "Vulpix", "Ninetales", "Meowth", "Persian", "Bellsprout", "Weepinbell", "Victreebel", "Koffing", "Weezing", "Pinsir"],
         optional: true,
       ),
       GuideStep(
@@ -2431,6 +2463,8 @@ const List<Guide> guidesList = [
         title: "87. Alolan Forms",
         description: "W grze można zdobyć Alolan Forms przez wymiany z NPC.\nWarto poszukać mieszkańców, którzy proponują wymianę zwykłego Pokémona na jego alolańską formę.\nDostępne są między innymi:\n• Alolan Rattata;\n• Alolan Raticate;\n• Alolan Raichu;\n• Alolan Sandshrew;\n• Alolan Sandslash;\n• Alolan Vulpix;\n• Alolan Ninetales;\n• Alolan Diglett;\n• Alolan Dugtrio;\n• Alolan Meowth;\n• Alolan Persian;\n• Alolan Geodude;\n• Alolan Graveler;\n• Alolan Golem;\n• Alolan Grimer;\n• Alolan Muk;\n• Alolan Exeggutor;\n• Alolan Marowak.\nNiektóre wymiany są zależne od wersji.",
         pokemonMentions: ["Rattata", "Raticate", "Raichu", "Sandshrew", "Sandslash", "Vulpix", "Ninetales", "Diglett", "Dugtrio", "Meowth", "Persian", "Geodude", "Graveler", "Golem", "Grimer", "Muk", "Exeggutor", "Marowak"],
+
+        pokemon: ["Rattata", "Raticate", "Raichu", "Sandshrew", "Sandslash", "Vulpix", "Ninetales", "Diglett", "Dugtrio", "Meowth", "Persian", "Geodude", "Graveler", "Golem", "Grimer", "Muk", "Exeggutor", "Marowak"],
         optional: true,
       ),
       GuideStep(
@@ -2438,6 +2472,8 @@ const List<Guide> guidesList = [
         title: "88. Kanto Pokédex",
         description: "Podstawowy Pokédex Let's Go obejmuje Pokémony z Kanto oraz Meltan i Melmetal.\nCelem jest zarejestrowanie wszystkich dostępnych gatunków.\nNie wystarczy zobaczyć Pokémona — trzeba go złapać lub zdobyć odpowiednią metodą.",
         pokemonMentions: ["Meltan", "Melmetal"],
+
+        pokemon: ["Meltan", "Melmetal"],
         optional: true,
       ),
       GuideStep(
@@ -2451,6 +2487,8 @@ const List<Guide> guidesList = [
         title: "90. Rare Spawns",
         description: "Niektóre Pokémony mogą pojawić się jako rzadkie spawny.\nPrzykłady:\n• Bulbasaur;\n• Charmander;\n• Squirtle;\n• Chansey;\n• Lapras;\n• Snorlax;\n• inne rzadkie gatunki.\nCatch Combo może zwiększyć szansę na pojawienie się rzadkich Pokémonów.\nPo zostaniu Championem można również spotykać rzadkie Pokémony latające na niebie.",
         pokemonMentions: ["Bulbasaur", "Charmander", "Squirtle", "Chansey", "Lapras", "Snorlax"],
+
+        pokemon: ["Bulbasaur", "Charmander", "Squirtle", "Chansey", "Lapras", "Snorlax"],
         optional: true,
       ),
       GuideStep(
